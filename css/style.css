@@ -2727,3 +2727,68 @@ table.data tfoot th { text-align: left; }
   .pg-tl-row { grid-template-columns: 1fr; }
   .pg-tl-sum { text-align: left; }
 }
+
+/* ---- Dungeon planner (WW-20) ---- */
+.dp-status, .bis-status { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; align-items: center; }
+.dp-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.dp-filter, .dp-chip, .bis-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 12px; line-height: 1.2; padding: 3px 8px; border-radius: 999px;
+  border: 1px solid var(--border, #3a342c); background: var(--bg-2, #1a1713); color: inherit;
+}
+.dp-filter { cursor: pointer; }
+.dp-filter.is-on { background: #3a3224; border-color: #c4a36a; }
+.dp-filter:disabled { opacity: 0.5; cursor: not-allowed; }
+.dp-chip-fit { background: #24341f; border-color: #6aaa4f; color: #c6e6b0; }
+.dp-chip-soon { background: #332c16; border-color: #c4a36a; }
+.dp-chip-forever { background: #1e2c33; border-color: #6a9ec4; }
+.dp-chip-classic, .bis-classic { background: #2a2418; border-color: #8a7a52; }
+.dp-chip-warn { background: #332018; border-color: #c47a4a; }
+.dp-howto, .bis-howto, .route-credit { margin: 0 0 12px; font-size: 13px; }
+.dp-howto summary, .bis-howto summary, .route-credit summary { cursor: pointer; }
+.dp-howto-list, .bis-howto ul { margin: 8px 0 0; padding-left: 1.2em; }
+.dp-card {
+  border: 1px solid var(--border, #3a342c);
+  border-radius: 8px; padding: 10px 12px; margin: 0 0 10px;
+  background: var(--bg-1, #14120f);
+}
+.dp-card.is-fit { border-color: #6aaa4f; box-shadow: inset 3px 0 0 #6aaa4f; }
+.dp-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between; }
+.dp-head h3, .bis-slot h3 { margin: 0; font-size: 16px; }
+.dp-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.dp-exp { margin: 6px 0 0; }
+.dp-exp summary { cursor: pointer; font-size: 13px; }
+.dp-count { font-variant-numeric: tabular-nums; opacity: 0.75; }
+.dp-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
+.dp-list li { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
+.dp-qname { font-weight: 600; }
+.route-reset-notice {
+  display: flex; gap: 10px; align-items: flex-start; justify-content: space-between;
+  border: 1px solid #c4a36a; background: #2a2418; border-radius: 8px; padding: 8px 10px; margin: 0 0 10px;
+  font-size: 13px;
+}
+.route-reset-notice p { margin: 0; }
+.route-reset-notice .btn { flex: 0 0 auto; }
+
+/* ---- Pre-raid BiS (WW-21) ---- */
+.bis-slots { display: grid; gap: 8px; }
+.bis-slot {
+  border: 1px solid var(--border, #3a342c);
+  border-radius: 8px; padding: 10px 12px;
+  background: var(--bg-1, #14120f);
+}
+.bis-picks { display: grid; gap: 6px; margin-top: 8px; }
+.bis-pick {
+  display: grid; grid-template-columns: 52px minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 8px; align-items: start; font-size: 13px;
+}
+.bis-pick-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.7; padding-top: 3px; }
+.bis-pick.is-best .bis-pick-label { color: #c6e6b0; opacity: 1; }
+.bis-pick-src { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.bis-src-text { font-size: 12px; opacity: 0.8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.bis-forever { background: #1e2c33; border-color: #6a9ec4; }
+@media (max-width: 899px) {
+  .bis-pick { grid-template-columns: 48px 1fr; }
+  .bis-pick-src { grid-column: 1 / -1; }
+  .dp-head { flex-direction: column; align-items: flex-start; }
+}

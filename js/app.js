@@ -412,9 +412,9 @@
     if (!name) return null;
     name = String(name).replace(/^#/, "");
     if (resolveGoldSub(name)) return "gold";
-    var aliases = { profession: "professions", prof: "professions", profs: "professions", farming: "gold", "gold-farms": "gold", dash: "dashboard", pet: "pets", hunter: "pets" };
+    var aliases = { profession: "professions", prof: "professions", profs: "professions", farming: "gold", "gold-farms": "gold", dash: "dashboard", pet: "pets", hunter: "pets", dungeon: "dungeons", planner: "dungeons", "pre-raid": "bis", preraid: "bis", bislist: "bis" };
     if (aliases[name]) name = aliases[name];
-    var valid = ["dashboard","character","goals","gold","professions","notes","items","talents","leveling","pets"];
+    var valid = ["dashboard","character","goals","gold","professions","notes","items","talents","leveling","dungeons","bis","pets"];
     return valid.indexOf(name) !== -1 ? name : null;
   }
 
@@ -456,6 +456,8 @@
     else if (name === "items") { if (window.ItemDB) window.ItemDB.onTab(); else renderItems(); }
     else if (name === "talents") { ensureTalentTooltipsLoaded(); renderTalents(); }
     else if (name === "leveling") renderLeveling();
+    else if (name === "dungeons") { if (window.DungeonPlanner) DungeonPlanner.render(); }
+    else if (name === "bis") { if (window.PreraidBis) PreraidBis.render(); }
     else if (name === "pets") { if (window.ForeverPets) ForeverPets.render(); }
     else if (name === "dashboard") { if (window.ForeverDash) ForeverDash.render(); }
   }
@@ -3022,16 +3024,23 @@
       return "<option value=\"" + v.id + "\"" + (v.id === L.variant ? " selected" : "") + ">" + escapeHtml(v.label) + "</option>";
     }).join("");
 
-    var banner = "<div class=\"route-banner\">";
-    banner += "<p><strong>Routes.</strong> " + escapeHtml((pack.meta && pack.meta.attribution) || "") + " Licensed under <strong>CC BY-NC-SA 4.0</strong> for personal non-commercial local use. Combined (the default) uses the current public RestedXP free Forever speedrun or dungeon guide through about level 21 (Alliance) or 22 (Horde), then hands off to OpenXP's 21–60 route, keeping each author's order. OpenXP's own 1–22 files are older copies of RestedXP (forked 2026-11-07); the combined path prefers the newer RestedXP early chapters.</p>";
+    var banner = "";
+    if (!L.openxp2NoticeDismissed) {
+      banner += "<div class=\"route-reset-notice\" id=\"openxp2Notice\" role=\"status\">";
+      banner += "<p>The late leveling route is now <strong>OpenXP 2.0</strong> (PoleStar, GPL-3.0) — a different author and path than OpenXP 1.3.66. Those old OpenXP checkboxes cannot be mapped reliably and have been reset. RestedXP free steps on Combined are unchanged.</p>";
+      banner += "<button type=\"button\" class=\"btn btn-sm\" id=\"openxp2NoticeDismiss\">Got it</button></div>";
+    }
+    banner += "<details class=\"route-credit\"><summary>Route sources and licence</summary>";
+    banner += "<p>" + escapeHtml((pack.meta && pack.meta.attribution) || "") + "</p>";
+    banner += "<p>RestedXP free chapters stay CC BY-NC-SA 4.0 (personal non-commercial local use, share-alike). OpenXP 2.0 and PoleStar are GPL-3.0; the licence and NOTICE are in docs/licenses/.</p>";
     if ((L.source || "combined") === "combined") {
-      banner += "<p><strong>New Forever zones.</strong> Combined also includes optional Forever Tracker add-on chapters (auto-optimized, not RestedXP/OpenXP) for Riverglades (35–45), Shen'dralas (38–45), and Mount Hyjal (55–60). They are built from already-fetched local quest data; nothing was invented. Use the <em>Include new zones</em> toggle (on by default). OpenXP chapters that share those level bands stay in the route — skip them with the overlapping-chapters button if you want to run only the new zones in that range.</p>";
+      banner += "<p>Combined keeps the public RestedXP free Forever chapters through about 21 Alliance / 22 Horde, then hands off to OpenXP 2.0 at 22–25. Optional Forever Tracker add-on chapters for Riverglades, Shen'dralas, and Mount Hyjal can still be included.</p>";
     }
-    if (L.migrated) banner += "<p class=\"less-tested\">Progress from the previous all-quests auto-route was reset because the steps changed. Checkboxes now follow these hand-picked guides.</p>";
+    if (L.migrated) banner += "<p class=\"less-tested\">Progress from the previous all-quests auto-route was reset because the steps changed.</p>";
     if (pack.meta && pack.meta.gaps && pack.meta.gaps.length) {
-      banner += "<p class=\"muted\"><strong>Flagged gaps (routes were not reordered):</strong> " + escapeHtml(pack.meta.gaps.filter(function(g){return !/paid RestedXP|LevelForge/.test(g);}).join(" ")) + "</p>";
+      banner += "<p class=\"muted\"><strong>Flagged gaps:</strong> " + escapeHtml(pack.meta.gaps.filter(function(g){return !/paid RestedXP|LevelForge/.test(g);}).join(" ")) + "</p>";
     }
-    banner += "</div>";
+    banner += "</details>";
 
     var curHtml = "";
     if (current) {
@@ -3198,7 +3207,11 @@
     root.addEventListener("click", function (ev) {
       var btn = ev.target.closest("button");
       if (!btn) return;
-      if (btn.id === "levelingFromLevel") {
+      if (btn.id === "openxp2NoticeDismiss") {
+        state.leveling.openxp2NoticeDismissed = true;
+        save(); renderLeveling();
+        return;
+      } else if (btn.id === "levelingFromLevel") {
         state.leveling.minLevel = ch().level || 1;
         state.leveling.maxLevel = 60;
         save(); renderLeveling();
@@ -3865,7 +3878,7 @@
     var tag = document.querySelector('script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261126e";
+    return m ? m[1] : "20261130a";
   }
 
   function ensureTalentTooltipsLoaded(cb) {

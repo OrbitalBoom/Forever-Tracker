@@ -2,7 +2,7 @@ const fs = require("fs");
 const http = require("http");
 const path = require("path");
 
-const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-petrank";
+const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-ahinline";
 const PORT = Number(process.env.FOREVER_PORT) || 8806;
 const OUT = path.join(ROOT, "screenshots", "petguide");
 const puppeteer = require("/tmp/pptr/node_modules/puppeteer-core");
@@ -134,8 +134,8 @@ async function overflow(page, label) {
 
   if (!boot.hasGuide) fail("pet guide section missing", boot);
   else ok("pet guide section is on the Pets tab");
-  if (!/pet-guide\.js\?v=20261126e/.test(boot.version)) fail("expected ?v=20261126e", boot.version);
-  else ok("cache bust is 20261126e");
+  if (!/pet-guide\.js\?v=20261130a/.test(boot.version)) fail("expected ?v=20261130a", boot.version);
+  else ok("cache bust is 20261130a");
   if (boot.familyCount !== 19) fail("expected 19 families", boot.familyCount);
   else ok("19 families in the comparison table");
 

@@ -2,7 +2,7 @@ const fs = require("fs");
 const http = require("http");
 const path = require("path");
 
-const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-petrank";
+const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-ahinline";
 const PORT = Number(process.env.FOREVER_PORT) || 8800;
 const OUT = path.join(ROOT, "screenshots", "pets-dash");
 const puppeteer = require("/tmp/pptr/node_modules/puppeteer-core");

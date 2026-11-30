@@ -2,7 +2,7 @@ const fs = require("fs");
 const http = require("http");
 const path = require("path");
 
-const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-petrank";
+const ROOT = process.env.FOREVER_ROOT || "/workspace/wow-forever-ahinline";
 const PORT = Number(process.env.FOREVER_PORT) || 8798;
 const OUT = path.join(ROOT, "screenshots", "tip-lock");
 const puppeteer = require("/tmp/pptr/node_modules/puppeteer-core");
@@ -147,7 +147,7 @@ async function hoverAir(page) {
   await openFarms(page, base);
   const ver = await page.evaluate(() => window.ItemTooltip && ItemTooltip.version);
   console.log("ItemTooltip.version", ver);
-  if (ver !== "20261126e") fail("expected version 20261126e", ver);
+  if (ver !== "20261130a") fail("expected version 20261130a", ver);
   else ok("version " + ver);
 
   // --- 1. Hover shows tooltip ---
