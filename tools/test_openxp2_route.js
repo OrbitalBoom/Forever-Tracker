@@ -83,7 +83,7 @@ const STATE = {
       combSteps: comb.stepCount,
     };
   });
-  if (pack.tag !== "v2.0.7") fail("expected OpenXP v2.0.7", pack.tag); else ok("OpenXP tag v2.0.7");
+  if (pack.tag !== "v2.0.11") fail("expected OpenXP v2.0.11", pack.tag); else ok("OpenXP tag v2.0.11");
   if (pack.license !== "GPL-3.0") fail("expected GPL-3.0", pack.license); else ok("meta license GPL-3.0");
   if (!/PoleStar/i.test(pack.attr || "") || !/GPL-3/.test(pack.attr || "")) fail("attribution missing PoleStar/GPL", pack.attr); else ok("attribution names PoleStar and GPL");
   if (!pack.oxpNames[0] || pack.oxpNames[0] !== "1-12 Durotar") fail("OpenXP route should start 1-12 Durotar", pack.oxpNames.slice(0, 3));

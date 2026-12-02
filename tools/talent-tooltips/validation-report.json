@@ -1,10 +1,10 @@
 {
-  "build": "1.60.1.71037",
+  "build": "1.60.1.71139",
   "zephras": {
-    "rankExact": 1275,
-    "rankTotal": 1297,
-    "rankRate": 0.9830377794911334,
-    "talentExact": 453,
+    "rankExact": 1254,
+    "rankTotal": 1294,
+    "rankRate": 0.9690880989180835,
+    "talentExact": 447,
     "talentTotal": 467
   },
   "sample": {
@@ -256,7 +256,7 @@
         "id": 104912
       }
     ],
-    "zephrasExact": 79,
+    "zephrasExact": 78,
     "zephrasTotal": 83
   },
   "wowhelm": {
@@ -513,6 +513,17 @@
   ],
   "zephrasMismatchesHead": [
     {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Oath of Light",
+      "id": 105330,
+      "rank": 1,
+      "zephras": "Swear an Oath to protect target ally for 1 hrs, increasing the healing of your Holy Light on them by up to 0, your Flash of Light by up to 0, and your Holy Shock by up to 0. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "ours": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 393.3335, your Flash of Light by up to 113.0835, and your Holy Shock by up to 226.1665. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "unresolved": [],
+      "scaled": true
+    },
+    {
       "class": "Hunter",
       "tree": "Beast Mastery",
       "name": "Summon Hawk",
@@ -626,17 +637,6 @@
       "unresolved": [
         "${($m1+($bh*$bc))*$<mult>}"
       ],
-      "scaled": false
-    },
-    {
-      "class": "Priest",
-      "tree": "Shadow Magic",
-      "name": "Vampiric Embrace",
-      "id": 105820,
-      "rank": 1,
-      "zephras": "Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec.",
-      "ours": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
-      "unresolved": [],
       "scaled": false
     },
     {
@@ -772,6 +772,204 @@
     },
     {
       "class": "Druid",
+      "tree": "Balance",
+      "name": "Starlight Wrath",
+      "id": 104923,
+      "rank": 1,
+      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
+      "ours": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Starlight Wrath",
+      "id": 104923,
+      "rank": 2,
+      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
+      "ours": "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Starlight Wrath",
+      "id": 104923,
+      "rank": 3,
+      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
+      "ours": "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Starlight Wrath",
+      "id": 104923,
+      "rank": 4,
+      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
+      "ours": "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Starlight Wrath",
+      "id": 104923,
+      "rank": 5,
+      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%.",
+      "ours": "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Moon and Stars",
+      "id": 104931,
+      "rank": 1,
+      "zephras": "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
+      "ours": "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Moon and Stars",
+      "id": 104931,
+      "rank": 2,
+      "zephras": "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage.",
+      "ours": "Increases the damage and critical strike chance of your Moonfire spell by 10%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Improved Starfire",
+      "id": 104933,
+      "rank": 1,
+      "zephras": "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
+      "ours": "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Improved Starfire",
+      "id": 104933,
+      "rank": 2,
+      "zephras": "Your Starfire spell has a 15% chance to stun its target for 3 sec.",
+      "ours": "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Eclipse",
+      "id": 104935,
+      "rank": 1,
+      "zephras": "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Eclipse",
+      "id": 104935,
+      "rank": 2,
+      "zephras": "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Eclipse",
+      "id": 104935,
+      "rank": 3,
+      "zephras": "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Dreamstate",
+      "id": 104936,
+      "rank": 1,
+      "zephras": "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+      "ours": "Increases the damage done by your Arcane and Nature spells by 2%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Dreamstate",
+      "id": 104936,
+      "rank": 2,
+      "zephras": "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
+      "ours": "Increases the damage done by your Arcane and Nature spells by 4%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Dreamstate",
+      "id": 104936,
+      "rank": 3,
+      "zephras": "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
+      "ours": "Increases the damage done by your Arcane and Nature spells by 6%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Dreamstate",
+      "id": 104936,
+      "rank": 4,
+      "zephras": "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
+      "ours": "Increases the damage done by your Arcane and Nature spells by 8%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Dreamstate",
+      "id": 104936,
+      "rank": 5,
+      "zephras": "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well.",
+      "ours": "Increases the damage done by your Arcane and Nature spells by 10%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
+      "tree": "Balance",
+      "name": "Moonkin Form",
+      "id": 104937,
+      "rank": 1,
+      "zephras": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "ours": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Druid",
       "tree": "Feral Combat",
       "name": "Feral Instinct",
       "id": 104940,
@@ -796,5 +994,5 @@
       "scaled": false
     }
   ],
-  "zephrasMismatchCount": 22
+  "zephrasMismatchCount": 40
 }

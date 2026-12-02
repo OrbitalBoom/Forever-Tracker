@@ -4,16 +4,16 @@
       "Horde": {
         "faction": "Horde",
         "verified": 18,
-        "unverified": 115,
-        "steps": 139,
+        "unverified": 103,
+        "steps": 127,
         "travel": {
           "label": "Forever Tracker add-on (auto-optimized, not RestedXP/OpenXP)",
           "verified": 18,
-          "unverified": 115,
-          "questCount": 133,
-          "steps": 139,
-          "naiveTravel": 325.8,
-          "optimizedTravel": 260.3,
+          "unverified": 103,
+          "questCount": 121,
+          "steps": 127,
+          "naiveTravel": 326.0,
+          "optimizedTravel": 260.5,
           "travelReducedPct": 20.1,
           "window": [
             55,
@@ -31,8 +31,8 @@
               "levels": [
                 57
               ],
-              "naiveTravel": 221.4,
-              "optimizedTravel": 136.4,
+              "naiveTravel": 221.7,
+              "optimizedTravel": 136.6,
               "travelReducedPct": 38.4
             },
             {
@@ -68,8 +68,8 @@
             "levels": [
               57
             ],
-            "naiveTravel": 221.4,
-            "optimizedTravel": 136.4,
+            "naiveTravel": 221.7,
+            "optimizedTravel": 136.6,
             "travelReducedPct": 38.4
           },
           {
@@ -117,24 +117,17 @@
           96999
         ],
         "questIdsUnverified": [
-          90487,
           91770,
           92009,
           95766,
-          95569,
           92594,
           91755,
           94479,
           92008,
-          95611,
           91754,
-          95568,
           92328,
-          93759,
           92959,
           93406,
-          93747,
-          96796,
           95320,
           95380,
           93952,
@@ -156,7 +149,6 @@
           93831,
           95318,
           95316,
-          90647,
           96978,
           93830,
           93833,
@@ -186,10 +178,8 @@
           92011,
           93832,
           92317,
-          92171,
           96252,
           96939,
-          96930,
           96321,
           95378,
           93773,
@@ -206,7 +196,6 @@
           92169,
           92960,
           91883,
-          95793,
           96971,
           96991,
           95273,
@@ -214,7 +203,6 @@
           93547,
           96302,
           93444,
-          93422,
           93521,
           93584,
           96003,
@@ -236,18 +224,18 @@
       },
       "Alliance": {
         "faction": "Alliance",
-        "verified": 24,
-        "unverified": 116,
+        "verified": 36,
+        "unverified": 104,
         "steps": 146,
         "travel": {
           "label": "Forever Tracker add-on (auto-optimized, not RestedXP/OpenXP)",
-          "verified": 24,
-          "unverified": 116,
+          "verified": 36,
+          "unverified": 104,
           "questCount": 140,
           "steps": 146,
-          "naiveTravel": 695.8,
-          "optimizedTravel": 233.9,
-          "travelReducedPct": 66.4,
+          "naiveTravel": 1168.9,
+          "optimizedTravel": 274.5,
+          "travelReducedPct": 76.5,
           "window": [
             55,
             60
@@ -258,7 +246,7 @@
                 55,
                 57
               ],
-              "verified": 15,
+              "verified": 23,
               "first": "Area Denial Skunks",
               "firstLevel": 56,
               "levels": [
@@ -266,25 +254,26 @@
                 56,
                 57
               ],
-              "naiveTravel": 514.6,
-              "optimizedTravel": 150.9,
-              "travelReducedPct": 70.7
+              "naiveTravel": 833.7,
+              "optimizedTravel": 154.7,
+              "travelReducedPct": 81.4
             },
             {
               "band": [
                 58,
                 60
               ],
-              "verified": 9,
+              "verified": 13,
               "first": "Unsealing Blackthorne Pact",
               "firstLevel": 59,
               "levels": [
                 58,
-                59
+                59,
+                60
               ],
-              "naiveTravel": 201.2,
-              "optimizedTravel": 83.0,
-              "travelReducedPct": 58.7
+              "naiveTravel": 355.2,
+              "optimizedTravel": 119.8,
+              "travelReducedPct": 66.3
             }
           ],
           "maxAhead": 0,
@@ -296,7 +285,7 @@
               55,
               57
             ],
-            "verified": 15,
+            "verified": 23,
             "first": "Area Denial Skunks",
             "firstLevel": 56,
             "levels": [
@@ -304,25 +293,26 @@
               56,
               57
             ],
-            "naiveTravel": 514.6,
-            "optimizedTravel": 150.9,
-            "travelReducedPct": 70.7
+            "naiveTravel": 833.7,
+            "optimizedTravel": 154.7,
+            "travelReducedPct": 81.4
           },
           {
             "band": [
               58,
               60
             ],
-            "verified": 9,
+            "verified": 13,
             "first": "Unsealing Blackthorne Pact",
             "firstLevel": 59,
             "levels": [
               58,
-              59
+              59,
+              60
             ],
-            "naiveTravel": 201.2,
-            "optimizedTravel": 83.0,
-            "travelReducedPct": 58.7
+            "naiveTravel": 355.2,
+            "optimizedTravel": 119.8,
+            "travelReducedPct": 66.3
           }
         ],
         "keys": [
@@ -346,9 +336,21 @@
           96559,
           93383,
           91881,
+          90647,
+          96796,
+          95568,
+          95569,
+          93747,
+          93759,
+          95611,
+          90487,
           96833,
           96676,
+          92171,
+          96930,
+          93422,
           92593,
+          95793,
           96494,
           96529,
           90702,
@@ -358,24 +360,17 @@
           91688
         ],
         "questIdsUnverified": [
-          90487,
           91770,
           92009,
           95766,
-          95569,
           92594,
           91755,
           94479,
           92008,
-          95611,
           91754,
-          95568,
           92328,
-          93759,
           92959,
           93406,
-          93747,
-          96796,
           95320,
           95380,
           93952,
@@ -398,7 +393,6 @@
           93831,
           95318,
           95316,
-          90647,
           96978,
           93830,
           93833,
@@ -428,10 +422,8 @@
           92011,
           93832,
           92317,
-          92171,
           96252,
           96939,
-          96930,
           96321,
           95378,
           93773,
@@ -448,7 +440,6 @@
           92169,
           92960,
           91883,
-          95793,
           96971,
           96991,
           95273,
@@ -456,7 +447,6 @@
           93547,
           96302,
           93444,
-          93422,
           93521,
           93584,
           96003,
@@ -481,16 +471,16 @@
       "Horde": {
         "faction": "Horde",
         "verified": 59,
-        "unverified": 35,
-        "steps": 102,
+        "unverified": 37,
+        "steps": 104,
         "travel": {
           "label": "Forever Tracker add-on (auto-optimized, not RestedXP/OpenXP)",
           "verified": 59,
-          "unverified": 35,
-          "questCount": 94,
-          "steps": 102,
+          "unverified": 37,
+          "questCount": 96,
+          "steps": 104,
           "naiveTravel": 794.3,
-          "optimizedTravel": 286.1,
+          "optimizedTravel": 286.2,
           "travelReducedPct": 64.0,
           "window": [
             35,
@@ -509,8 +499,8 @@
                 36
               ],
               "naiveTravel": 38.4,
-              "optimizedTravel": 21.2,
-              "travelReducedPct": 44.8
+              "optimizedTravel": 21.1,
+              "travelReducedPct": 45.1
             },
             {
               "band": [
@@ -525,9 +515,9 @@
                 39,
                 40
               ],
-              "naiveTravel": 135.6,
-              "optimizedTravel": 81.1,
-              "travelReducedPct": 40.2
+              "naiveTravel": 135.7,
+              "optimizedTravel": 81.3,
+              "travelReducedPct": 40.1
             },
             {
               "band": [
@@ -594,8 +584,8 @@
               36
             ],
             "naiveTravel": 38.4,
-            "optimizedTravel": 21.2,
-            "travelReducedPct": 44.8
+            "optimizedTravel": 21.1,
+            "travelReducedPct": 45.1
           },
           {
             "band": [
@@ -610,9 +600,9 @@
               39,
               40
             ],
-            "naiveTravel": 135.6,
-            "optimizedTravel": 81.1,
-            "travelReducedPct": 40.2
+            "naiveTravel": 135.7,
+            "optimizedTravel": 81.3,
+            "travelReducedPct": 40.1
           },
           {
             "band": [
@@ -745,11 +735,13 @@
           95472,
           95322,
           95295,
+          96028,
           96067,
           95296,
           95383,
           95321,
           95325,
+          96027,
           95118,
           95792,
           95261,
@@ -782,8 +774,8 @@
           "unverified": 36,
           "questCount": 109,
           "steps": 117,
-          "naiveTravel": 1709.3,
-          "optimizedTravel": 800.4,
+          "naiveTravel": 1709.6,
+          "optimizedTravel": 800.5,
           "travelReducedPct": 53.2,
           "window": [
             35,
@@ -802,8 +794,8 @@
                 36,
                 37
               ],
-              "naiveTravel": 192.0,
-              "optimizedTravel": 116.1,
+              "naiveTravel": 192.1,
+              "optimizedTravel": 116.3,
               "travelReducedPct": 39.5
             },
             {
@@ -819,8 +811,8 @@
                 39,
                 40
               ],
-              "naiveTravel": 797.8,
-              "optimizedTravel": 218.7,
+              "naiveTravel": 797.9,
+              "optimizedTravel": 218.6,
               "travelReducedPct": 72.6
             },
             {
@@ -889,8 +881,8 @@
               36,
               37
             ],
-            "naiveTravel": 192.0,
-            "optimizedTravel": 116.1,
+            "naiveTravel": 192.1,
+            "optimizedTravel": 116.3,
             "travelReducedPct": 39.5
           },
           {
@@ -906,8 +898,8 @@
               39,
               40
             ],
-            "naiveTravel": 797.8,
-            "optimizedTravel": 218.7,
+            "naiveTravel": 797.9,
+            "optimizedTravel": 218.6,
             "travelReducedPct": 72.6
           },
           {
@@ -1087,18 +1079,18 @@
     "Shen'dralas": {
       "Horde": {
         "faction": "Horde",
-        "verified": 1,
-        "unverified": 35,
-        "steps": 39,
+        "verified": 11,
+        "unverified": 26,
+        "steps": 41,
         "travel": {
           "label": "Forever Tracker add-on (auto-optimized, not RestedXP/OpenXP)",
-          "verified": 1,
-          "unverified": 35,
-          "questCount": 36,
-          "steps": 39,
-          "naiveTravel": 0,
-          "optimizedTravel": 0,
-          "travelReducedPct": null,
+          "verified": 11,
+          "unverified": 26,
+          "questCount": 37,
+          "steps": 41,
+          "naiveTravel": 163.9,
+          "optimizedTravel": 92.5,
+          "travelReducedPct": 43.6,
           "window": [
             38,
             45
@@ -1106,18 +1098,36 @@
           "bands": [
             {
               "band": [
+                38,
+                40
+              ],
+              "verified": 3,
+              "first": "Ravaging Ravagers",
+              "firstLevel": 38,
+              "levels": [
+                38,
+                40
+              ],
+              "naiveTravel": 35.7,
+              "optimizedTravel": 17.9,
+              "travelReducedPct": 50.0
+            },
+            {
+              "band": [
                 41,
                 43
               ],
-              "verified": 1,
-              "first": "Checking Things Out",
-              "firstLevel": 43,
+              "verified": 8,
+              "first": "Mountain of Bones",
+              "firstLevel": 42,
               "levels": [
+                41,
+                42,
                 43
               ],
-              "naiveTravel": 0,
-              "optimizedTravel": 0,
-              "travelReducedPct": null
+              "naiveTravel": 110.3,
+              "optimizedTravel": 74.6,
+              "travelReducedPct": 32.4
             }
           ],
           "maxAhead": 0,
@@ -1126,39 +1136,61 @@
         "bands": [
           {
             "band": [
+              38,
+              40
+            ],
+            "verified": 3,
+            "first": "Ravaging Ravagers",
+            "firstLevel": 38,
+            "levels": [
+              38,
+              40
+            ],
+            "naiveTravel": 35.7,
+            "optimizedTravel": 17.9,
+            "travelReducedPct": 50.0
+          },
+          {
+            "band": [
               41,
               43
             ],
-            "verified": 1,
-            "first": "Checking Things Out",
-            "firstLevel": 43,
+            "verified": 8,
+            "first": "Mountain of Bones",
+            "firstLevel": 42,
             "levels": [
+              41,
+              42,
               43
             ],
-            "naiveTravel": 0,
-            "optimizedTravel": 0,
-            "travelReducedPct": null
+            "naiveTravel": 110.3,
+            "optimizedTravel": 74.6,
+            "travelReducedPct": 32.4
           }
         ],
         "keys": [
+          "addon||Shen'dralas 38-40 (Horde)",
           "addon||Shen'dralas 41-43 (Horde)",
           "addon||Shen'dralas unverified (Horde)"
         ],
         "violations": [],
         "questIdsVerified": [
-          93122
+          93035,
+          93037,
+          92894,
+          92844,
+          92847,
+          92873,
+          92893,
+          93066,
+          93062,
+          93122,
+          93125
         ],
         "questIdsUnverified": [
           93041,
-          93035,
           93034,
-          92894,
-          93037,
           96010,
-          92873,
-          93062,
-          92847,
-          92893,
           93450,
           93451,
           93058,
@@ -1166,9 +1198,7 @@
           96060,
           93016,
           99257,
-          93066,
           93341,
-          93125,
           93072,
           99258,
           93394,
@@ -1188,17 +1218,17 @@
       },
       "Alliance": {
         "faction": "Alliance",
-        "verified": 3,
-        "unverified": 35,
-        "steps": 42,
+        "verified": 2,
+        "unverified": 26,
+        "steps": 31,
         "travel": {
           "label": "Forever Tracker add-on (auto-optimized, not RestedXP/OpenXP)",
-          "verified": 3,
-          "unverified": 35,
-          "questCount": 38,
-          "steps": 42,
-          "naiveTravel": 0.0,
-          "optimizedTravel": 0.0,
+          "verified": 2,
+          "unverified": 26,
+          "questCount": 28,
+          "steps": 31,
+          "naiveTravel": 0,
+          "optimizedTravel": 0,
           "travelReducedPct": null,
           "window": [
             38,
@@ -1218,21 +1248,6 @@
               ],
               "naiveTravel": 0,
               "optimizedTravel": 0,
-              "travelReducedPct": null
-            },
-            {
-              "band": [
-                41,
-                43
-              ],
-              "verified": 1,
-              "first": "Mountain of Bones",
-              "firstLevel": 42,
-              "levels": [
-                42
-              ],
-              "naiveTravel": 0.0,
-              "optimizedTravel": 0.0,
               "travelReducedPct": null
             }
           ],
@@ -1254,45 +1269,21 @@
             "naiveTravel": 0,
             "optimizedTravel": 0,
             "travelReducedPct": null
-          },
-          {
-            "band": [
-              41,
-              43
-            ],
-            "verified": 1,
-            "first": "Mountain of Bones",
-            "firstLevel": 42,
-            "levels": [
-              42
-            ],
-            "naiveTravel": 0.0,
-            "optimizedTravel": 0.0,
-            "travelReducedPct": null
           }
         ],
         "keys": [
           "addon||Shen'dralas 38-40 (Alliance)",
-          "addon||Shen'dralas 41-43 (Alliance)",
           "addon||Shen'dralas unverified (Alliance)"
         ],
         "violations": [],
         "questIdsVerified": [
           92841,
-          92846,
-          92844
+          92846
         ],
         "questIdsUnverified": [
           93041,
-          93035,
           93034,
-          92894,
-          93037,
           96010,
-          92873,
-          93062,
-          92847,
-          92893,
           93450,
           93451,
           93058,
@@ -1300,9 +1291,7 @@
           96060,
           93016,
           99257,
-          93066,
           93341,
-          93125,
           93072,
           99258,
           93394,
@@ -1372,8 +1361,9 @@
       {
         "zone": "Shen'dralas",
         "after": "39-40 Desolace",
-        "key": "addon||Shen'dralas 41-43 (Horde)",
+        "key": "addon||Shen'dralas 38-40 (Horde)",
         "keys": [
+          "addon||Shen'dralas 38-40 (Horde)",
           "addon||Shen'dralas 41-43 (Horde)",
           "addon||Shen'dralas unverified (Horde)"
         ],
@@ -1465,7 +1455,6 @@
         "key": "addon||Shen'dralas 38-40 (Alliance)",
         "keys": [
           "addon||Shen'dralas 38-40 (Alliance)",
-          "addon||Shen'dralas 41-43 (Alliance)",
           "addon||Shen'dralas unverified (Alliance)"
         ],
         "overlaps": [

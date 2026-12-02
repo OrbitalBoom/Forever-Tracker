@@ -63,3 +63,7 @@ Live auction prices are *not* stored in these files; the UI reads `data/prices.j
 ## PvP-only flags
 
 `tools/items/flag_pvp_items.py` marks items that are only available from battlegrounds, honor ranks, or PvP vendors. It reads Forever ItemSparse (`RequiredPVPRank`, `MinFactionID` for the six battleground reputations), NorgannonDB vendors/quests/drops, and CMaNGOS `npc_vendor` / `requiredhonorrank` / `RequiredReputationFaction` / PvP quests. Items that also drop in the world or are sold by a non-PvP vendor are left unflagged. `build_items.py` runs this after writing the database so a rebuild keeps the flags. Reference tables used for battleground maps, areas, and faction templates live in `tools/items/pvp-src/pvp-ref.json` (Forever client 1.60.1.71037).
+
+## Client patch without a full rebuild
+
+`tools/items/apply_client_diff.py` compares the wago.tools `ItemSparse` exports of two client builds and updates only name, binding, vendor sell and vendor buy on items already in `data/items` (index, chunks and gear), then records the build and the changed items in `meta.js` (`clientBuild`, `clientPatches`). It never adds items, stats or drops. The Dec 2, 2026 refresh used it for 1.60.1.71037 → 1.60.1.71139 (26 items: rogue poisons, Blinding Powder and Occult Poison bind on pickup, Totem of the Storm → Totem of the Maelstrom, and a few vendor prices). Use it when a full `build_items.py` run would change unrelated fields.

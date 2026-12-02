@@ -43,3 +43,7 @@ Per-rank values prefer `TraitDefinitionEffectPoints` curves. When a spell has `E
 ## Validation
 
 The builder compares every rank’s resolved text to the Zephras rank strings already in `js/talents.js`. Level-scaling spells are compared at the spell’s base level as well as 60, because Zephras listings typically show the un-scaled (base-level) figures. Wowhelm talent descriptions often use un-curved rank-1 `SpellEffect` values (they even label higher ranks “Shows rank 1 values”), so they are a secondary check — useful for ability cost / range / cast / cooldown, not for per-rank curve numbers.
+
+## Server-side hotfix text
+
+Blizzard sometimes changes talents with server hotfixes that the wago.tools client tables do not show yet (the Nov 25 / Dec 1, 2026 Balance Druid rework, for example). After running the builder, run `python3 tools/talent-tooltips/apply_hotfix_text.py`: for talents whose Zephras text in `js/talents.js` (which includes the hotfix cache) differs from the client spell text, it uses the Zephras rank text and marks the entry with a `hotfix` note. Durations and values only listed in the Blizzard notes (Oath of Light, 60 minutes) are patched with the notes URL. Running it again is safe (already-patched text is left alone). Nothing is invented.

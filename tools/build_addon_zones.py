@@ -28,8 +28,8 @@ ZONE_AREA = {"Riverglades": 16591, "Shen'dralas": 16651, "Mount Hyjal": 616}
 PLACEHOLDER_RE = re.compile(r"^\s*(reuse\s*me|<.*>|\[?unused\]?|nyi|placeholder)\s*$", re.I)
 NORG_META = {}
 
-ZEPHRAS_BUILD = "1.60.1.70959"
-ZEPHRAS_DATE = "2026-11-25"
+ZEPHRAS_BUILD = "1.60.1.71139"
+ZEPHRAS_DATE = "2026-12-02"
 
 HUB_RADIUS = 6.0  # map %; pickups this close are batched
 

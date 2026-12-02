@@ -1,9 +1,9 @@
 {
-  "openxpTag": "v2.0.7",
-  "openxpSha": "3eb7c90b56d4250ec38ab25744e607d3ba9d853a",
+  "openxpTag": "v2.0.11",
+  "openxpSha": "f6d5f3850084c2689465d474c32e8696a060938c",
   "polestarSha": "19bd636e7d6f33231770f6029c76d2d4dfc63798",
   "chapters": 65,
-  "openxpRoutes": 44,
+  "openxpRoutes": 43,
   "combinedRoutes": 55,
   "droppedOldOpenxpChapters": 152,
   "spliceErrors": [],
@@ -56,6 +56,7 @@
       "Riverglades 46-47 (Horde)",
       "Riverglades unverified (Horde)",
       "36-38 Dustwallow Marsh & Desolace",
+      "Shen'dralas 38-40 (Horde)",
       "Shen'dralas 41-43 (Horde)",
       "Shen'dralas unverified (Horde)",
       "38-39 Alterac Mountains & Arathi Highlands",
@@ -78,7 +79,7 @@
       "59-60 Felwood, Moonglade & Winterspring"
     ],
     "handoff": 5,
-    "stepsOpenxp": 2101,
-    "stepsCombined": 2775
+    "stepsOpenxp": 2164,
+    "stepsCombined": 2779
   }
 }

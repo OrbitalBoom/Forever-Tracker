@@ -15,7 +15,11 @@
  *
  * Principal sources (checked 20 Nov 2026; Blizzard Forever hotfix notes
  * re-checked 25 Nov 2026 through the 23 Nov list — dungeon resets are now
- * capped at 5 per hour, flagged on the two reset farms below):
+ * capped at 5 per hour, flagged on the two reset farms below; re-checked
+ * again 2 Dec 2026 through the 1 Dec list — outdoor enemies now deal 20%
+ * more damage and 50+ dungeon enemies 10% more, alongside about 25% more
+ * player health, noted in the disclaimer. No listed farm's mobs, loot or
+ * respawns were changed by the 25 Nov or 1 Dec notes):
  * - Conquest Capped, "Best Spots for Levels 30-45", updated 16 Nov 2026,
  *   EU AH prices of 15 Nov 2026.
  *   https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/
@@ -67,7 +71,7 @@
 window.GOLD_FARMS_META = {
   built: "2026-11-20",
   priceHouse: "US Normal Horde (house 114), same feed as the Profession guide",
-  disclaimer: "Gold per hour and gold per kill move with the Auction House and with how fast you pull. Per-kill figures use sourced drop chances × average stack size × this site’s current US Normal Horde AH market value, plus a sourced coin drop and grey vendor value when those exist. When a source also published a kills/hour figure, that rate is used. Otherwise gold/hour is estimated as gold/kill × kills/min × 60, using a default of 2 kills/min (120/hour) for a typical solo at-level single-pull grind — the same “two kills a minute” ByteTavern uses, and in the 100–150/hour range Classic guides often cite (Conquest Capped assumes 100/hour). That estimate is marked with a ~ and does not change sourced rows. Sourced snapshots are not promises. Nothing here invents drop rates."
+  disclaimer: "Gold per hour and gold per kill move with the Auction House and with how fast you pull. Per-kill figures use sourced drop chances × average stack size × this site’s current US Normal Horde AH market value, plus a sourced coin drop and grey vendor value when those exist. When a source also published a kills/hour figure, that rate is used. Otherwise gold/hour is estimated as gold/kill × kills/min × 60, using a default of 2 kills/min (120/hour) for a typical solo at-level single-pull grind — the same “two kills a minute” ByteTavern uses, and in the 100–150/hour range Classic guides often cite (Conquest Capped assumes 100/hour). That estimate is marked with a ~ and does not change sourced rows. Sourced snapshots are not promises. Nothing here invents drop rates. Blizzard’s 1 Dec 2026 hotfix made outdoor enemies deal 20% more damage (level 50+ dungeon enemies 10% more) while raising player health about 25% and food, bandage and potion healing 25%, so kill rates published before 1 Dec may be slightly optimistic."
 };
 window.GOLD_FARMS = [
 

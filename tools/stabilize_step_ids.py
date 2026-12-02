@@ -18,6 +18,14 @@ import json
 import sys
 from datetime import date
 
+# A renamed chapter (new key -> previous key). Steps that are unchanged keep the
+# previous chapter's IDs, so saved checkboxes carry over. RestedXP made
+# "Skyborne V2" its default Zephras Isle route on Dec 1, 2026 (commit f6c67cb3).
+CHAPTER_ALIASES = {
+    "RestedXP Forever Guide (A)||1-9 Zephras Isle V2": "RestedXP Forever Guide (A)||1-9 Zephras Isle",
+    "RestedXP Forever Guide (A)||9-13 Zephras Isle V2": "RestedXP Forever Guide (A)||9-13 Zephras Isle",
+}
+
 
 def load(path):
     text = open(path, encoding="utf-8").read()
@@ -43,6 +51,8 @@ def main(old_path, new_path):
     kept = reassigned = renamed = 0
     for key, ch in new["chapters"].items():
         prev = old["chapters"].get(key)
+        if not prev and key in CHAPTER_ALIASES:
+            prev = old["chapters"].get(CHAPTER_ALIASES[key])
         if not prev or key.startswith("addon|"):
             continue  # add-on chapter IDs are already keyed by quest, not by line
         go, gn = groups(prev["steps"]), groups(ch["steps"])

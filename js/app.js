@@ -68,6 +68,30 @@
     if (!t.classic.trees) t.classic.trees = {};
     if (!t.mode) t.mode = "forever";
     if (!t.activeSpec) t.activeSpec = "primary";
+    clampForeverTalentRanks(t);
+  }
+
+  /* A hotfix can lower a talent's max rank (Nov 25, 2026: Improved Starfire 5 -> 2).
+     Lower saved ranks above the current Forever maximum once per loaded state. */
+  var talentClampChecked = null;
+  function clampForeverTalentRanks(t) {
+    if (talentClampChecked === t) return;
+    talentClampChecked = t;
+    var pack = window.WOW_TALENTS_FOREVER || window.WOW_TALENTS || [];
+    var cls = t.class || (state.character && state.character.class);
+    var data = pack.find(function (c) { return c.name === cls; });
+    if (!data) return;
+    [t.foreverPrimary, t.foreverSecondary].forEach(function (store) {
+      if (!store || !store.trees) return;
+      data.trees.forEach(function (tree) {
+        var m = store.trees[tree.name];
+        if (!m) return;
+        tree.talents.forEach(function (tl) {
+          var k = String(tl.id);
+          if (m[k] > tl.maxRank) m[k] = tl.maxRank;
+        });
+      });
+    });
   }
 
   function talentMode() {
@@ -2971,7 +2995,7 @@
           index: out.length, k: kind, z: zone || chp.name, lv: lv || 1,
           title: title || kind, detail: bits.join(" "),
           sx: x, sy: y, ss: ss, q: q, qn: qn, tags: tags, sid: sid || (key + ":" + i),
-          chapter: chp.name, race: race
+          chapter: chp.name, csrc: chp.source, race: race
         });
       }
     }
@@ -3131,6 +3155,8 @@
     if (step.tags && step.tags.indexOf("unverified") !== -1) html += "<span class=\"src-tag missing\">Unverified</span>";
     if (step.sx != null) {
       var a = coordLabel(step.ss);
+      // "guide" coords on RestedXP chapters come from RestedXP, not OpenXP 2.0 / PoleStar
+      if (step.ss === "guide" && step.csrc === "rxp") a = { cls: a.cls, text: "From the RestedXP guide" };
       html += "<span class=\"coord-tag\">" + Number(step.sx).toFixed(1) + ", " + Number(step.sy).toFixed(1) + "</span>";
       html += "<span class=\"src-tag " + a.cls + "\">" + escapeHtml(a.text) + "</span>";
     } else if (step.ss === "world-unconverted") {
@@ -3878,7 +3904,7 @@
     var tag = document.querySelector('script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261130a";
+    return m ? m[1] : "20261202a";
   }
 
   function ensureTalentTooltipsLoaded(cb) {

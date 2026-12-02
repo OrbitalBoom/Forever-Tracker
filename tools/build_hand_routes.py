@@ -50,7 +50,7 @@ STARTS = {
         "Troll": ("RestedXP Forever Guide (H)", "1-6 Durotar"),
         "Scourge": ("RestedXP Forever Guide (H)", "1-6 Tirisfal Glades"),
         "Tauren": ("RestedXP Forever Guide (H)", "1-6 Mulgore"),
-        "Skyborne": ("RestedXP Forever Guide (A)", "1-9 Zephras Isle"),  # group swapped by faction later
+        "Skyborne": ("RestedXP Forever Guide (A)", "1-9 Zephras Isle V2"),  # group swapped by faction later; V2 is RestedXP's default since Dec 1, 2026
     },
     "dungeon": {
         "Human": ("RestedXP Forever Dungeon Guide (A)", "1-6 Northshire"),
@@ -1287,16 +1287,16 @@ def main():
         "Riverglades does not appear in the imported RestedXP free or OpenXP 1–60 routes.",
         "Mount Hyjal does not appear in the imported RestedXP free or OpenXP 1–60 routes.",
         "Shen'dralas appears only on the Alliance OpenXP 40–41 chapter; it is not in the Horde OpenXP route or the RestedXP free routes.",
-        "Zephras Isle is covered in the Skyborne 1–9 / 9–13 (Alliance) or 9–12 (Horde) RestedXP chapters.",
+        "Zephras Isle is covered in the Skyborne 1–9 / 9–13 (Alliance) or 9–12 (Horde) RestedXP chapters (V2 since Dec 1, 2026).",
         "LevelForge community 1–60 chains were not imported: the addon is MIT, but individual guide authors keep their rights and there is no clear redistribution license for bundling those routes here.",
         "The user's paid RestedXP string was not used or decrypted.",
         "OpenXP 1.x (RestedXP-based, CC BY-NC-SA 4.0) ends at tag v1.3.66, which is what is imported here. OpenXP 2.0+ replaced it with PoleStar's 1–60 route (fitzforge/polestar, GPL-3.0); that is a different route under a different license and has not been imported. It does not cover Riverglades, Shen'dralas, or Mount Hyjal either.",
-        "RestedXP added a WIP 'Skyborne V2' Zephras Isle route (1-9 / 9-13 Zephras Isle V2). Both the original and V2 are marked default for Skyborne in RestedXP's files, so the Skyborne start here stays on the original chapters.",
+        "RestedXP made 'Skyborne V2' (1-9 / 9-13 Zephras Isle V2) the default Skyborne route on Dec 1, 2026 (commit f6c67cb3) and hid the original chapters (#internal). The Skyborne speedrun start here follows V2; RestedXP's Skyborne Dungeon Guide chapters now include the V2 steps.",
     ]
     stats["parsingGaps"] = gaps
 
     meta = {
-        "builtAt": "2026-11-25",
+        "builtAt": "2026-12-02",
         "levelCap": 60,
         "schema": 2,
         "defaultSource": "combined",
