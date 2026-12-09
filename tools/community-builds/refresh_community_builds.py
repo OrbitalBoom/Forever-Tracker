@@ -1155,6 +1155,27 @@ def source_label_for(rec: dict) -> str:
     return " · ".join(bits)
 
 
+def previous_ids(path: Path) -> dict:
+    """ID stem (ID without the trailing list index) -> ID in the current file."""
+    out = {}
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError:
+        return out
+    m = re.search(r"window\.WOW_TALENT_COMMUNITY_BUILDS\s*=\s*", text)
+    if not m:
+        return out
+    try:
+        rows, _ = json.JSONDecoder().raw_decode(text[m.end():])
+    except ValueError:
+        return out
+    for r in rows:
+        bid = r.get("id") or ""
+        stem = re.sub(r"-\d+$", "", bid)
+        out.setdefault(stem, bid)
+    return out
+
+
 def make_id(cls: str, level: int, code_key: str, idx: int) -> str:
     slug = re.sub(r"[^a-z0-9]+", "-", code_key.lower()).strip("-")[:80]
     return f"community-tf-{cls.lower()}-{level}-{slug}-{idx}"
@@ -1323,8 +1344,25 @@ def main() -> int:
             b["name"],
         )
     )
+    # Keep IDs stable across refreshes: a build seen before (same class, level
+    # and allocation) keeps its previous ID, so a loaded community build stays
+    # selected. New builds get a fresh ID that no earlier build used.
+    prev_ids = previous_ids(args.out)
+    used = set(prev_ids.values())
+    taken = set()
     for i, b in enumerate(builds, 1):
-        b["id"] = make_id(b["class"], b["level"], b["allocKey"], i)
+        stem = make_id(b["class"], b["level"], b["allocKey"], 0)[:-2]
+        old_id = prev_ids.get(stem)
+        if old_id and old_id not in taken:
+            b["id"] = old_id
+        else:
+            n = i
+            cand = make_id(b["class"], b["level"], b["allocKey"], n)
+            while cand in used or cand in taken:
+                n += 1000
+                cand = make_id(b["class"], b["level"], b["allocKey"], n)
+            b["id"] = cand
+        taken.add(b["id"])
         b["sourceLabel"] = source_label_for(b)
 
     compact = [compact_build(b) for b in builds]

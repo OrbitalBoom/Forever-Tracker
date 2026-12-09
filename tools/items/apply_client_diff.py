@@ -116,14 +116,15 @@ def main(old_csv, new_csv, new_build):
         total[p.name] = rewrite(p, lambda o: sum(patch_rec(r) for r in o.values()))
 
     def meta_fn(o):
+        prev = o.get("clientBuild") or o.get("clientBuildBase") or "1.60.1.71037"
+        o.setdefault("clientBuildBase", o.get("clientBuildBase") or prev)
         o["clientBuild"] = new_build
         o.setdefault("clientPatches", []).append({
             "build": new_build,
-            "from": o.get("clientBuildBase") or "1.60.1.71037",
+            "from": prev,
             "fields": ["name", "bind", "sell", "buy"],
             "items": len(changes),
         })
-        o["clientBuildBase"] = o["clientPatches"][-1]["from"]
         return 1
     total["meta.js"] = rewrite(OUT / "meta.js", meta_fn)
     print("client changes", len(changes), "patched", {k: v for k, v in total.items() if v})

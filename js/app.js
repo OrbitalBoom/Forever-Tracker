@@ -3904,7 +3904,7 @@
     var tag = document.querySelector('script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261202a";
+    return m ? m[1] : "20261209a";
   }
 
   function ensureTalentTooltipsLoaded(cb) {

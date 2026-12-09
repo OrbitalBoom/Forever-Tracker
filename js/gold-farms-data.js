@@ -19,7 +19,12 @@
  * again 2 Dec 2026 through the 1 Dec list — outdoor enemies now deal 20%
  * more damage and 50+ dungeon enemies 10% more, alongside about 25% more
  * player health, noted in the disclaimer. No listed farm's mobs, loot or
- * respawns were changed by the 25 Nov or 1 Dec notes):
+ * respawns were changed by the 25 Nov or 1 Dec notes; re-checked 9 Dec 2026
+ * through the 8 Dec list — the Waylaid Crates entry notes the 8 Dec crate-tier
+ * fix and the new one-time Trading Company quests; Hunter and Warlock pets
+ * now have 25% more health but deal 20% less auto-attack damage (8 Dec), and
+ * boss Bind-on-Pickup loot only goes to players present at the kill (7 Dec).
+ * No listed farm's mobs, drops or respawns were changed by the 3–8 Dec notes):
  * - Conquest Capped, "Best Spots for Levels 30-45", updated 16 Nov 2026,
  *   EU AH prices of 15 Nov 2026.
  *   https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/
@@ -429,7 +434,7 @@ window.GOLD_FARMS = [
       note: "Forever-specific. boosting.pro and theforeverguides: Apprentice Textiles from level 10 (example bundles 20 Light Leather or 40 Linen). A sealed Apprentice crate is reported as 5 Merchant's Favor (10 with uncommon bundles); Journeyman 10 (20). This is a currency turn-in, not a raw-gold farm. Sell the mats on the AH if they beat vendor plus Favor value.",
       date: "2026-11-01"
     },
-    risk: "Favor values for Expert/Artisan crates were still unpublished in the launch-week guides. Some Wowhead comments reported crate counts that did not match the tooltip.",
+    risk: "Favor values for Expert/Artisan crates were still unpublished in the launch-week guides. Some Wowhead comments reported crate counts that did not match the tooltip. Blizzard's 8 Dec 2026 hotfix: stocking Wool, Silk, Mageweave or Runecloth (and Golden Power Cores) now gives the intended crate tier (it was giving a lower one), writs are now slightly more common than crates, and Craftsman's Writs are one-time quests (no longer daily) with more reputation and gold. A new one-time quest, “You're Hired!” (after “Shipping Label”), takes 3 more stocked Waylaid Crates for 3000 reputation, 25 Merchant's Favor and a Sealed Journeyman's Writ.",
     tag: "forever",
     sources: [
       { title: "WoW Forever Gold Guide: Best Gold Farms by Level", url: "https://boosting.pro/wow-forever-gold-guide/", date: "2026-11-01", site: "boosting.pro" },

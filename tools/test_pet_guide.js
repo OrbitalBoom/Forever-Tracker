@@ -134,8 +134,8 @@ async function overflow(page, label) {
 
   if (!boot.hasGuide) fail("pet guide section missing", boot);
   else ok("pet guide section is on the Pets tab");
-  if (!/pet-guide\.js\?v=20261202a/.test(boot.version)) fail("expected ?v=20261202a", boot.version);
-  else ok("cache bust is 20261202a");
+  if (!/pet-guide\.js\?v=20261209a/.test(boot.version)) fail("expected ?v=20261209a", boot.version);
+  else ok("cache bust is 20261209a");
   if (boot.familyCount !== 19) fail("expected 19 families", boot.familyCount);
   else ok("19 families in the comparison table");
 

@@ -12,8 +12,8 @@
           "unverified": 103,
           "questCount": 121,
           "steps": 127,
-          "naiveTravel": 326.0,
-          "optimizedTravel": 260.5,
+          "naiveTravel": 325.7,
+          "optimizedTravel": 260.4,
           "travelReducedPct": 20.1,
           "window": [
             55,
@@ -31,9 +31,9 @@
               "levels": [
                 57
               ],
-              "naiveTravel": 221.7,
-              "optimizedTravel": 136.6,
-              "travelReducedPct": 38.4
+              "naiveTravel": 221.4,
+              "optimizedTravel": 136.5,
+              "travelReducedPct": 38.3
             },
             {
               "band": [
@@ -50,7 +50,7 @@
               ],
               "naiveTravel": 126.5,
               "optimizedTravel": 123.9,
-              "travelReducedPct": 2.1
+              "travelReducedPct": 2.0
             }
           ],
           "maxAhead": 0,
@@ -68,9 +68,9 @@
             "levels": [
               57
             ],
-            "naiveTravel": 221.7,
-            "optimizedTravel": 136.6,
-            "travelReducedPct": 38.4
+            "naiveTravel": 221.4,
+            "optimizedTravel": 136.5,
+            "travelReducedPct": 38.3
           },
           {
             "band": [
@@ -87,7 +87,7 @@
             ],
             "naiveTravel": 126.5,
             "optimizedTravel": 123.9,
-            "travelReducedPct": 2.1
+            "travelReducedPct": 2.0
           }
         ],
         "keys": [
@@ -101,8 +101,8 @@
           97007,
           96830,
           94782,
-          90854,
           92609,
+          90854,
           95769,
           96616,
           97119,
@@ -233,8 +233,8 @@
           "unverified": 104,
           "questCount": 140,
           "steps": 146,
-          "naiveTravel": 1168.9,
-          "optimizedTravel": 274.5,
+          "naiveTravel": 1168.4,
+          "optimizedTravel": 274.1,
           "travelReducedPct": 76.5,
           "window": [
             55,
@@ -254,9 +254,9 @@
                 56,
                 57
               ],
-              "naiveTravel": 833.7,
-              "optimizedTravel": 154.7,
-              "travelReducedPct": 81.4
+              "naiveTravel": 833.3,
+              "optimizedTravel": 154.5,
+              "travelReducedPct": 81.5
             },
             {
               "band": [
@@ -271,8 +271,8 @@
                 59,
                 60
               ],
-              "naiveTravel": 355.2,
-              "optimizedTravel": 119.8,
+              "naiveTravel": 355.1,
+              "optimizedTravel": 119.7,
               "travelReducedPct": 66.3
             }
           ],
@@ -293,9 +293,9 @@
               56,
               57
             ],
-            "naiveTravel": 833.7,
-            "optimizedTravel": 154.7,
-            "travelReducedPct": 81.4
+            "naiveTravel": 833.3,
+            "optimizedTravel": 154.5,
+            "travelReducedPct": 81.5
           },
           {
             "band": [
@@ -310,8 +310,8 @@
               59,
               60
             ],
-            "naiveTravel": 355.2,
-            "optimizedTravel": 119.8,
+            "naiveTravel": 355.1,
+            "optimizedTravel": 119.7,
             "travelReducedPct": 66.3
           }
         ],

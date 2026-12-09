@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Replace OpenXP 1.3.66 chapters in leveling-data.js with OpenXP 2.0 (PoleStar).
 
-OpenXP 2.0 (https://github.com/mjared123/OpenXP, tag v2.0.11) is a different
+OpenXP 2.0 (https://github.com/mjared123/OpenXP, tag v2.0.14) is a different
 author and licence from OpenXP 1.x: the 1-60 route is PoleStar's
 (https://github.com/fitzforge/polestar), both GPL-3.0. RestedXP chapters and
 Forever Tracker add-on zone chapters are left in place. Combined routes keep
@@ -26,9 +26,9 @@ UIMAP = Path("/tmp/guides/RXPGuides/Scripts/UiMap.1.15.9.69722.csv")
 FQ_PATH = Path("/tmp/wowdata/quests/fq-quests.json")
 STATS = ROOT / "tools/openxp2-stats.json"
 
-OXP_TAG = "v2.0.11"
-OXP_SHA = "f6d5f3850084c2689465d474c32e8696a060938c"
-OXP_DATE = "2026-12-01T19:02:48+00:00"
+OXP_TAG = "v2.0.14"
+OXP_SHA = "c1f239113b29fafc010f4a85488f20b4e62d01b2"
+OXP_DATE = "2026-12-05T10:47:40-06:00"
 POLESTAR_SHA = "19bd636e7d6f33231770f6029c76d2d4dfc63798"
 
 COLOR = re.compile(r"\|c[0-9A-Fa-f]{8}")
@@ -1020,7 +1020,7 @@ def main():
         "tag": OXP_TAG,
         "sha": OXP_SHA,
         "date": OXP_DATE,
-        "subject": "Release 2.0.11 (PoleStar 1–60 route)",
+        "subject": "Release 2.0.14 (PoleStar 1–60 route)",
         "url": "https://github.com/mjared123/OpenXP",
         "license": "GPL-3.0",
     }

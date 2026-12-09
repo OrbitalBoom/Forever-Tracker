@@ -42,7 +42,7 @@
     var tag = document.querySelector('script[src*="js/ah-flips.js"], script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src && src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261202a";
+    return m ? m[1] : "20261209a";
   }
   function loadScript(src) {
     return new Promise(function (resolve, reject) {

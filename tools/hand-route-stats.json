@@ -1,8 +1,8 @@
 {
   "rxp": {
-    "sha": "b18608152703046dbcf62157e3847cff76f185c6",
-    "date": "2026-12-02T11:28:14+07:00",
-    "subject": "1-22 dungeon guide updates"
+    "sha": "1bc6c8c5f599be1c3bd7f4f2dfa67de19a0acb4b",
+    "date": "2026-12-09T10:45:52Z",
+    "subject": "Update deDE retail starter guides from Pontoon"
   },
   "openxp": {
     "sha": "b3f094095ceca7a5eee1d64b2851c861cf25ecf1",
@@ -352,8 +352,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 2742,
-      "questRefs": 2751,
+      "steps": 2747,
+      "questRefs": 2750,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -424,7 +424,7 @@
         "59-60 Orgrimmar"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -436,8 +436,8 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2610,
-      "questRefs": 2629,
+      "steps": 2613,
+      "questRefs": 2630,
       "chapters": [
         "1-6 Northshire",
         "6-11 Elwynn Forest",
@@ -532,8 +532,8 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2579,
-      "questRefs": 2606,
+      "steps": 2584,
+      "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -629,8 +629,8 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2579,
-      "questRefs": 2606,
+      "steps": 2584,
+      "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -726,8 +726,8 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 2402,
-      "questRefs": 2531,
+      "steps": 2407,
+      "questRefs": 2538,
       "chapters": [
         "1-6 Shadowglen",
         "6-11 Teldrassil",
@@ -821,8 +821,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 2821,
-      "questRefs": 2892,
+      "steps": 2831,
+      "questRefs": 2899,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -904,7 +904,7 @@
         "59-60 Stormwind City"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 3,
         "Mount Hyjal": 0
@@ -918,7 +918,7 @@
   "combinedDungeon": {
     "Undead": {
       "faction": "Horde",
-      "steps": 2454,
+      "steps": 2456,
       "questRefs": 2446,
       "chapters": [
         "1-6 Tirisfal Glades",
@@ -1005,7 +1005,7 @@
     },
     "Orc": {
       "faction": "Horde",
-      "steps": 2569,
+      "steps": 2571,
       "questRefs": 2513,
       "chapters": [
         "1-6 Durotar",
@@ -1094,7 +1094,7 @@
     },
     "Troll": {
       "faction": "Horde",
-      "steps": 2569,
+      "steps": 2571,
       "questRefs": 2513,
       "chapters": [
         "1-6 Durotar",
@@ -1183,7 +1183,7 @@
     },
     "Tauren": {
       "faction": "Horde",
-      "steps": 2224,
+      "steps": 2226,
       "questRefs": 2312,
       "chapters": [
         "1-6 Mulgore",
@@ -1269,8 +1269,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 2810,
-      "questRefs": 2792,
+      "steps": 2817,
+      "questRefs": 2791,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -1344,7 +1344,7 @@
         "59-60 Orgrimmar"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -1356,8 +1356,8 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2457,
-      "questRefs": 2491,
+      "steps": 2453,
+      "questRefs": 2482,
       "chapters": [
         "1-6 Northshire",
         "6-11 Elwynn Forest",
@@ -1453,8 +1453,8 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2426,
-      "questRefs": 2468,
+      "steps": 2424,
+      "questRefs": 2466,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -1551,8 +1551,8 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2426,
-      "questRefs": 2468,
+      "steps": 2424,
+      "questRefs": 2466,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -1649,8 +1649,8 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 2295,
-      "questRefs": 2412,
+      "steps": 2294,
+      "questRefs": 2413,
       "chapters": [
         "1-6 Shadowglen",
         "6-11 Teldrassil",
@@ -1744,8 +1744,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 2668,
-      "questRefs": 2754,
+      "steps": 2671,
+      "questRefs": 2751,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -1828,7 +1828,7 @@
         "59-60 Stormwind City"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 3,
         "Mount Hyjal": 0
@@ -1933,8 +1933,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 1595,
-      "questRefs": 1345,
+      "steps": 1600,
+      "questRefs": 1344,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -1943,7 +1943,7 @@
         "17-22 Stonetalon/Barrens/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -1955,8 +1955,8 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 1308,
-      "questRefs": 1009,
+      "steps": 1311,
+      "questRefs": 1010,
       "chapters": [
         "1-6 Northshire",
         "6-11 Elwynn Forest",
@@ -1980,8 +1980,8 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 1277,
-      "questRefs": 986,
+      "steps": 1282,
+      "questRefs": 994,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -2006,8 +2006,8 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 1277,
-      "questRefs": 986,
+      "steps": 1282,
+      "questRefs": 994,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -2032,8 +2032,8 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 1100,
-      "questRefs": 911,
+      "steps": 1105,
+      "questRefs": 918,
       "chapters": [
         "1-6 Shadowglen",
         "6-11 Teldrassil",
@@ -2056,8 +2056,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 1519,
-      "questRefs": 1272,
+      "steps": 1529,
+      "questRefs": 1279,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -2068,7 +2068,7 @@
         "20-21 Darkshore/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 785,
+        "Zephras Isle": 790,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -2429,8 +2429,8 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2610,
-      "questRefs": 2629,
+      "steps": 2613,
+      "questRefs": 2630,
       "chapters": [
         "1-6 Northshire",
         "6-11 Elwynn Forest",
@@ -2523,8 +2523,8 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2579,
-      "questRefs": 2606,
+      "steps": 2584,
+      "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -2618,8 +2618,8 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2579,
-      "questRefs": 2606,
+      "steps": 2584,
+      "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -2713,8 +2713,8 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 2294,
-      "questRefs": 2466,
+      "steps": 2299,
+      "questRefs": 2473,
       "chapters": [
         "1-6 Shadowglen",
         "6-11 Teldrassil",
@@ -2828,7 +2828,7 @@
         "Windshaper Skyborne",
         "High Order Skyborne"
       ],
-      "steps": 1570
+      "steps": 1580
     },
     "Riverglades": {
       "races": [],

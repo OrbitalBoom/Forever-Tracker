@@ -212,6 +212,9 @@ SOURCE_FIX = {
     # Nov 17, 2026: "The quest 'The Old Ways' now grants the Orcish War Leggings recipe via an item ...
     # a replacement from Sumi inside the nearby blacksmithing hut once the quest is completed."
     "Orcish War Leggings": (164, "q", "Quest: The Old Ways (replacement from Sumi after the quest)"),
+    # Dec 8, 2026: "Mooncloth Boots is now correctly learned upon completion of the quest 'Sacred Cloth'.
+    # If you are missing this recipe, you can speak with Meilosh while above 240 Tailoring to learn it again."
+    "Mooncloth Boots": (197, "q", "Quest: Sacred Cloth (if you are missing it, Meilosh teaches it again above 240 Tailoring)"),
 }
 # Dec 1, 2026 hotfixes (server-side; the client SpellReagents still show the old reagents):
 # "Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour."
@@ -219,6 +222,7 @@ SOURCE_FIX = {
 # "The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth
 #  (was incorrectly a Linen Cloak)."  Counts not mentioned in the notes are kept.
 HOTFIX_URL_DEC1 = "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026"
+HOTFIX_URL_DEC8 = "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
 REAGENT_FIX = {  # (profession id, recipe name) -> [(old item, old count, new item, new count)]
     (185, "Pincer Bites"): [(10284, 1, 2678, 1)],
     (185, "Skywall Souffle"): [(10284, 1, 2678, 1), (6889, 2, 6889, 1)],
@@ -348,7 +352,7 @@ for iid in sorted(used_items):
 meta = {
     "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
     "clientBuild": WAGO_BUILD, "lpdbVersion": LPDB_VERSION,
-    "counts": stats, "hotfixesApplied": applied_fixes, "hotfixSource": HOTFIX_URL, "hotfixSources": [HOTFIX_URL, HOTFIX_URL_DEC1],
+    "counts": stats, "hotfixesApplied": applied_fixes, "hotfixSource": HOTFIX_URL, "hotfixSources": [HOTFIX_URL, HOTFIX_URL_DEC1, HOTFIX_URL_DEC8],
     "itemsMissingFromClient": missing,
     "itemFields": ["name", "quality", "vendorBuyCopper", "vendorSellCopper", "soldByVendor", "vendorStack"],
 }

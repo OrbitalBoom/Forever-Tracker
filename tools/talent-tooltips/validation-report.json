@@ -1,10 +1,10 @@
 {
-  "build": "1.60.1.71139",
+  "build": "1.60.1.71346",
   "zephras": {
-    "rankExact": 1254,
+    "rankExact": 1239,
     "rankTotal": 1294,
-    "rankRate": 0.9690880989180835,
-    "talentExact": 447,
+    "rankRate": 0.9574961360123647,
+    "talentExact": 438,
     "talentTotal": 467
   },
   "sample": {
@@ -256,7 +256,7 @@
         "id": 104912
       }
     ],
-    "zephrasExact": 78,
+    "zephrasExact": 77,
     "zephrasTotal": 83
   },
   "wowhelm": {
@@ -429,8 +429,8 @@
     {
       "name": "Moonkin Form",
       "kind": "desc-rank1",
-      "ours": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-      "wowhelm": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "ours": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+      "wowhelm": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
       "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
     }
   ],
@@ -519,9 +519,64 @@
       "id": 105330,
       "rank": 1,
       "zephras": "Swear an Oath to protect target ally for 1 hrs, increasing the healing of your Holy Light on them by up to 0, your Flash of Light by up to 0, and your Holy Shock by up to 0. Only one Oath of Light may be sworn by the Paladin at any one time.",
-      "ours": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 393.3335, your Flash of Light by up to 113.0835, and your Holy Shock by up to 226.1665. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "ours": "Swear an Oath to protect target ally for 1 hr, increasing the healing of your Holy Light on them by up to 590, your Flash of Light by up to 172.0835, and your Holy Shock by up to 339.25. Only one Oath of Light may be sworn by the Paladin at any one time.",
       "unresolved": [],
       "scaled": true
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Holy Shock",
+      "id": 105323,
+      "rank": 1,
+      "zephras": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 110 to 118 healing to an ally.",
+      "ours": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Protection",
+      "name": "Improved Righteous Fury",
+      "id": 105634,
+      "rank": 1,
+      "zephras": "While Righteous Fury is active, all damage taken is reduced by 3%.",
+      "ours": "While Righteous Fury is active, all damage taken is reduced by 4%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Protection",
+      "name": "Improved Righteous Fury",
+      "id": 105634,
+      "rank": 2,
+      "zephras": "While Righteous Fury is active, all damage taken is reduced by 6%.",
+      "ours": "While Righteous Fury is active, all damage taken is reduced by 8%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Protection",
+      "name": "Improved Righteous Fury",
+      "id": 105634,
+      "rank": 3,
+      "zephras": "While Righteous Fury is active, all damage taken is reduced by 9%.",
+      "ours": "While Righteous Fury is active, all damage taken is reduced by 12%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Protection",
+      "name": "Holy Shield",
+      "id": 105628,
+      "rank": 1,
+      "zephras": "Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+      "ours": "Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+      "unresolved": [],
+      "scaled": false
     },
     {
       "class": "Hunter",
@@ -537,6 +592,28 @@
       "scaled": false
     },
     {
+      "class": "Hunter",
+      "tree": "Survival",
+      "name": "Strider Kick",
+      "id": 104981,
+      "rank": 1,
+      "zephras": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
+      "ours": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Assassination",
+      "name": "Mutilate",
+      "id": 105709,
+      "rank": 1,
+      "zephras": "Instantly attacks with both weapons for 90% weapon damage plus an additional 39.6 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+      "ours": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
       "class": "Rogue",
       "tree": "Combat",
       "name": "Riposte",
@@ -547,6 +624,61 @@
       "unresolved": [
         "$19718d"
       ],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Combat",
+      "name": "Aggression",
+      "id": 105730,
+      "rank": 1,
+      "zephras": "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
+      "ours": "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Combat",
+      "name": "Aggression",
+      "id": 105730,
+      "rank": 2,
+      "zephras": "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
+      "ours": "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Combat",
+      "name": "Aggression",
+      "id": 105730,
+      "rank": 3,
+      "zephras": "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%.",
+      "ours": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Combat",
+      "name": "Dual Wield Specialization",
+      "id": 113635,
+      "rank": 1,
+      "zephras": "Increases the damage done by your off-hand weapon by 25%.",
+      "ours": "Increases the damage done by your off-hand weapon by 50%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Combat",
+      "name": "Dual Wield Specialization",
+      "id": 113635,
+      "rank": 2,
+      "zephras": "Increases the damage done by your off-hand weapon by 50%.",
+      "ours": "Increases the damage done by your off-hand weapon by 100%.",
+      "unresolved": [],
       "scaled": false
     },
     {
@@ -568,6 +700,72 @@
       "rank": 1,
       "zephras": "Increases your Stealth detection as if you were 1 levels higher and reduces your chance to be hit by spells and ranged attacks by 2%.",
       "ours": "Increases your Stealth detection as if you were 1 level higher and reduces your chance to be hit by spells and ranged attacks by 2%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Hemorrhage",
+      "id": 105748,
+      "rank": 1,
+      "zephras": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+      "ours": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Boot Knife",
+      "id": 105750,
+      "rank": 1,
+      "zephras": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
+      "ours": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Boot Knife",
+      "id": 105750,
+      "rank": 2,
+      "zephras": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
+      "ours": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Boot Knife",
+      "id": 105750,
+      "rank": 3,
+      "zephras": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
+      "ours": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Boot Knife",
+      "id": 105750,
+      "rank": 4,
+      "zephras": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
+      "ours": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Rogue",
+      "tree": "Subtlety",
+      "name": "Boot Knife",
+      "id": 105750,
+      "rank": 5,
+      "zephras": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target.",
+      "ours": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
       "unresolved": [],
       "scaled": false
     },
@@ -640,13 +838,79 @@
       "scaled": false
     },
     {
+      "class": "Priest",
+      "tree": "Shadow Magic",
+      "name": "Improved Mind Flay",
+      "id": 105825,
+      "rank": 1,
+      "zephras": "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
+      "ours": "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Priest",
+      "tree": "Shadow Magic",
+      "name": "Improved Mind Flay",
+      "id": 105825,
+      "rank": 2,
+      "zephras": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage.",
+      "ours": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Priest",
+      "tree": "Shadow Magic",
+      "name": "Shadow Weaving",
+      "id": 105821,
+      "rank": 1,
+      "zephras": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+      "ours": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Priest",
+      "tree": "Shadow Magic",
+      "name": "Shadow Weaving",
+      "id": 105821,
+      "rank": 2,
+      "zephras": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+      "ours": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Priest",
+      "tree": "Shadow Magic",
+      "name": "Shadow Weaving",
+      "id": 105821,
+      "rank": 3,
+      "zephras": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+      "ours": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Shaman",
+      "tree": "Elemental Combat",
+      "name": "Call of Thunder",
+      "id": 104760,
+      "rank": 1,
+      "zephras": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
+      "ours": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
       "class": "Shaman",
       "tree": "Enhancement",
       "name": "Maelstrom Weapon",
       "id": 104741,
       "rank": 1,
       "zephras": "When you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+      "ours": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec.",
       "unresolved": [
         "${($mws*$s2/60)*100}"
       ],
@@ -659,7 +923,7 @@
       "id": 104741,
       "rank": 2,
       "zephras": "When you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+      "ours": "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec.",
       "unresolved": [
         "${($mws*$s2/60)*100}"
       ],
@@ -672,7 +936,7 @@
       "id": 104741,
       "rank": 3,
       "zephras": "When you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+      "ours": "Increases your chance to hit with spells by 5% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec.",
       "unresolved": [
         "${($mws*$s2/60)*100}"
       ],
@@ -685,7 +949,7 @@
       "id": 104741,
       "rank": 4,
       "zephras": "When you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+      "ours": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec.",
       "unresolved": [
         "${($mws*$s2/60)*100}"
       ],
@@ -698,7 +962,7 @@
       "id": 104741,
       "rank": 5,
       "zephras": "When you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+      "ours": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
       "unresolved": [
         "${($mws*$s2/60)*100}"
       ],
@@ -716,283 +980,7 @@
         "${$s1+($SPFR*0.1)*($11189s3/100+1)}"
       ],
       "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 1,
-      "zephras": "Your Searing Pain generates 17% less threat and brands the target for 10 sec. Your pet's next 2 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 17% less threat and brands the target for 10 sec. Your pet's next 2 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 2,
-      "zephras": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 3,
-      "zephras": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Destruction",
-      "name": "Conflagrate",
-      "id": 105880,
-      "rank": 1,
-      "zephras": "Ignites a target that is already afflicted by your Immolate spell, dealing 84 to 106 Fire damage and consuming your Immolate effect.",
-      "ours": "Ignites a target that is already afflicted by your Immolate spell, dealing 111 to 142 Fire damage and consuming your Immolate effect.",
-      "unresolved": [],
-      "scaled": true
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Starlight Wrath",
-      "id": 104923,
-      "rank": 1,
-      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
-      "ours": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Starlight Wrath",
-      "id": 104923,
-      "rank": 2,
-      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
-      "ours": "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Starlight Wrath",
-      "id": 104923,
-      "rank": 3,
-      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
-      "ours": "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Starlight Wrath",
-      "id": 104923,
-      "rank": 4,
-      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
-      "ours": "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Starlight Wrath",
-      "id": 104923,
-      "rank": 5,
-      "zephras": "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%.",
-      "ours": "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Moon and Stars",
-      "id": 104931,
-      "rank": 1,
-      "zephras": "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
-      "ours": "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Moon and Stars",
-      "id": 104931,
-      "rank": 2,
-      "zephras": "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage.",
-      "ours": "Increases the damage and critical strike chance of your Moonfire spell by 10%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Improved Starfire",
-      "id": 104933,
-      "rank": 1,
-      "zephras": "Your Starfire spell has a 8% chance to stun its target for 3 sec.",
-      "ours": "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Improved Starfire",
-      "id": 104933,
-      "rank": 2,
-      "zephras": "Your Starfire spell has a 15% chance to stun its target for 3 sec.",
-      "ours": "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Eclipse",
-      "id": 104935,
-      "rank": 1,
-      "zephras": "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Eclipse",
-      "id": 104935,
-      "rank": 2,
-      "zephras": "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Eclipse",
-      "id": 104935,
-      "rank": 3,
-      "zephras": "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "ours": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Dreamstate",
-      "id": 104936,
-      "rank": 1,
-      "zephras": "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
-      "ours": "Increases the damage done by your Arcane and Nature spells by 2%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Dreamstate",
-      "id": 104936,
-      "rank": 2,
-      "zephras": "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
-      "ours": "Increases the damage done by your Arcane and Nature spells by 4%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Dreamstate",
-      "id": 104936,
-      "rank": 3,
-      "zephras": "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
-      "ours": "Increases the damage done by your Arcane and Nature spells by 6%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Dreamstate",
-      "id": 104936,
-      "rank": 4,
-      "zephras": "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
-      "ours": "Increases the damage done by your Arcane and Nature spells by 8%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Dreamstate",
-      "id": 104936,
-      "rank": 5,
-      "zephras": "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well.",
-      "ours": "Increases the damage done by your Arcane and Nature spells by 10%.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Balance",
-      "name": "Moonkin Form",
-      "id": 104937,
-      "rank": 1,
-      "zephras": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-      "ours": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Feral Combat",
-      "name": "Feral Instinct",
-      "id": 104940,
-      "rank": 1,
-      "zephras": "Increases damage done by your Swipe ability by 10% and reduces the chance enemies have to detect you while Prowling as if you were 1 levels higher.",
-      "ours": "Increases damage done by your Swipe ability by 10% and reduces the chance enemies have to detect you while Prowling as if you were 1 level higher.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Feral Combat",
-      "name": "Shifting Power",
-      "id": 113563,
-      "rank": 1,
-      "zephras": "Instantly convert ? Mana into ? Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
-      "ours": "Instantly convert $c Mana into $s2 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
-      "unresolved": [
-        "$c",
-        "$s2"
-      ],
-      "scaled": false
     }
   ],
-  "zephrasMismatchCount": 40
+  "zephrasMismatchCount": 55
 }
