@@ -48,7 +48,7 @@ def groups(steps):
 def main(old_path, new_path):
     old, new = load(old_path), load(new_path)
     tag = date.today().strftime("%Y%m%d")
-    kept = reassigned = renamed = 0
+    kept = reassigned = renamed = minor = 0
     for key, ch in new["chapters"].items():
         prev = old["chapters"].get(key)
         if not prev and key in CHAPTER_ALIASES:
@@ -72,6 +72,30 @@ def main(old_path, new_path):
                 for i in rows:
                     ch["steps"][i][-1] = oid
                 matched.add(blk.b + k)
+        # Minor edits (typo fix, moved coordinates): inside a replaced block of
+        # equal length, a step of the same kind for the same quests whose text
+        # is still at least 80% the same keeps its previous ID, so a checkbox is
+        # not lost over a typo. Anything else gets a fresh ID below.
+        taken = {go[blk.a + k][0] for blk in sm.get_matching_blocks() for k in range(blk.size)}
+        for op, a0, a1, b0, b1 in sm.get_opcodes():
+            if op != "replace" or (a1 - a0) != (b1 - b0):
+                continue
+            for k in range(a1 - a0):
+                og, ng = go[a0 + k], gn[b0 + k]
+                if len(og[1]) != len(ng[1]) or og[0] in taken:
+                    continue
+                os_, ns_ = prev["steps"][og[1][0]], ch["steps"][ng[1][0]]
+                if os_[0] != ns_[0] or os_[8] != ns_[8]:
+                    continue
+                ot = " ".join(str(prev["steps"][i][3]) + " " + str(prev["steps"][i][4]) for i in og[1])
+                nt = " ".join(str(ch["steps"][i][3]) + " " + str(ch["steps"][i][4]) for i in ng[1])
+                if difflib.SequenceMatcher(None, ot, nt, autojunk=False).ratio() < 0.8:
+                    continue
+                for i in ng[1]:
+                    ch["steps"][i][-1] = og[0]
+                matched.add(b0 + k)
+                taken.add(og[0])
+                minor += 1
         used = {ch["steps"][gn[j][1][0]][-1] for j in matched}
         for j, (nid, rows) in enumerate(gn):
             if j in matched:
@@ -87,7 +111,7 @@ def main(old_path, new_path):
             used.add(sid)
     with open(new_path, "w", encoding="utf-8") as f:
         f.write("window.WOW_LEVELING = " + json.dumps(new, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    print(f"step groups: kept {kept}, re-pointed to previous ID {reassigned}, new/edited with fresh ID {renamed}")
+    print(f"step groups: kept {kept}, re-pointed to previous ID {reassigned}, minor edits kept previous ID {minor}, new/edited with fresh ID {renamed}")
 
 
 if __name__ == "__main__":

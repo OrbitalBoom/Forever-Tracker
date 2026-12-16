@@ -671,6 +671,13 @@ canvas.chart {
   font-style: italic;
   margin-top: 6px;
 }
+#talentTipFloat.classic-talent-tip .tt-hotfix {
+  display: block;
+  color: #ff9d3d;
+  font-size: 11px;
+  margin-top: 6px;
+  white-space: normal;
+}
 #talentTipFloat.classic-talent-tip .tt-heat {
   display: block;
   color: #c9a227;

@@ -28,8 +28,43 @@ ZONE_AREA = {"Riverglades": 16591, "Shen'dralas": 16651, "Mount Hyjal": 616}
 PLACEHOLDER_RE = re.compile(r"^\s*(reuse\s*me|<.*>|\[?unused\]?|nyi|placeholder)\s*$", re.I)
 NORG_META = {}
 
-ZEPHRAS_BUILD = "1.60.1.71346"
-ZEPHRAS_DATE = "2026-12-09"
+ZEPHRAS_BUILD = "1.60.1.71427"
+ZEPHRAS_DATE = "2026-12-16"
+
+# OpenXP 2.1+ ships SoupEngine zone guides for the new zones (separate guide group,
+# not OpenXP's default route). They are faction-specific GPL-3.0 guides built from
+# forever-db (PoleStar) and QuestieDB. A quest that a faction's zone guide accepts
+# counts as a faction tag for that faction when Zephras has none; its accept spot
+# fills missing pickup coordinates. Zephras' own side always wins on conflict.
+SOUP_DIR = "/tmp/src/OpenXP/OpenXP/Guides/SoupEngine"  # OpenXP v2.1.1 checkout (git clone https://github.com/mjared123/OpenXP)
+SOUP_FILES = {"Riverglades": "SoupZone-Riverglades.lua", "Shen'dralas": "SoupZone-Shendralas.lua", "Mount Hyjal": "SoupZone-MountHyjal.lua"}
+SOUP_META = {}
+SOUP_TAG = "v2.1.1"
+
+
+def load_soup():
+    """{quest id: {"factions": set, "xy": {faction: (x, y)}}} from SoupEngine zone guides."""
+    out = {}
+    if not SOUP_DIR or not Path(SOUP_DIR).exists():
+        return out
+    step_re = re.compile(r"\{\s*\n((?:\s*\{ \"[^\n]*\n)+)\s*\},?")
+    for fac in ("Horde", "Alliance"):
+        for zone, fn in SOUP_FILES.items():
+            path = Path(SOUP_DIR) / fac / fn
+            if not path.exists():
+                continue
+            text = path.read_text(encoding="utf-8")
+            for m in step_re.finditer(text):
+                block = m.group(1)
+                g = re.search(r'\{ "goto", x = ([\d.]+), y = ([\d.]+), zone = "(\d+)" \}', block)
+                for a in re.finditer(r'\{ "accept", quest = (\d+)', block):
+                    qid = int(a.group(1))
+                    rec = out.setdefault(qid, {"factions": set(), "xy": {}, "zone": zone})
+                    rec["factions"].add(fac)
+                    if g and fac not in rec["xy"]:
+                        rec["xy"][fac] = (round(float(g.group(1)), 1), round(float(g.group(2)), 1))
+    return out
+
 
 HUB_RADIUS = 6.0  # map %; pickups this close are batched
 
@@ -532,6 +567,8 @@ def emit_quest_step(zone, q, prefix, start_lv, tags="addon|newzone"):
             bits.append("Giver {} (no coordinates).".format(q["giver"]))
         if q.get("side"):
             bits.append("Listed side: {}.".format(q["side"]))
+        elif (q.get("soup") or {}).get("factions"):
+            bits.append("In OpenXP's {} zone guide.".format(" and ".join(sorted(q["soup"]["factions"]))))
         if q.get("level"):
             bits.append("Quest level {}.".format(q["level"]))
         if q.get("turnin") and q["turnin"].get("name"):
@@ -591,6 +628,14 @@ def build_zone_chapters(zone, faction, quests, travel_text, start_lv):
     verified, unverified = [], []
     for q in quests:
         fac = side_ok(q.get("side"), faction)
+        soup = q.get("soup") or {}
+        q = dict(q)
+        if fac is None and faction in soup.get("factions", ()):
+            fac = True
+            q["side_src"] = "openxp-soupengine"
+        if not q.get("xy") and not q.get("outside") and soup.get("xy", {}).get(faction):
+            q["xy"] = soup["xy"][faction]
+            q["xy_src"] = "openxp-soupengine"
         has_xy = bool(q.get("xy")) or bool(q.get("outside"))
         window_ok = in_window(q, lo, hi)
         reasons = []
@@ -843,6 +888,14 @@ def insert_after(chapters, after_candidates, new_keys):
 
 def main():
     allq = merge_quests()
+    soup = load_soup()
+    attached = 0
+    for qid, q in allq.items():
+        if qid in soup and soup[qid]["zone"] == q["zone"]:
+            q["soup"] = soup[qid]
+            attached += 1
+    SOUP_META.update({"quests": len(soup), "matched": attached})
+    print("OpenXP SoupEngine zone guides: quests", len(soup), "matched", attached)
     by_zone = defaultdict(list)
     for q in allq.values():
         by_zone[q["zone"]].append(q)
@@ -967,13 +1020,15 @@ def main():
                 NORG_META.get("version") or "?",
                 next((x.get("version") for x in (NORG_META.get("sources") or []) if x.get("name") == "QuestieDB"), "?")),
             "tyler3497/forever-quests and ForeverDB snapshot were checked; they have no Riverglades / Shen'dralas / Mount Hyjal records",
-        ],
+        ] + ([
+            "OpenXP {} SoupEngine zone guides (GPL-3.0; built from forever-db and QuestieDB): a quest that a faction's zone guide accepts counts as that faction's tag when Zephras has none, and its accept spot fills missing pickup coordinates ({} quests matched)".format(SOUP_TAG, SOUP_META.get("matched"))
+        ] if SOUP_META.get("matched") else []),
         "norgannondb": NORG_META.get("stats"),
         "levelBands": LEVEL_BANDS,
         "gaps": [
             "forever-quests and ForeverDB have no records for these zones; prerequisites, exclusiveTo and turn-ins come from NorgannonDB where it lists them.",
             "Zephras list tags (data-also=chain) are too loose to treat as a prerequisite graph and were not used as chains.",
-            "Many quests have no faction tag (especially Shen'dralas and Mount Hyjal); those are optional/unverified at the end of each chapter. NorgannonDB has no race restriction on them either, and NPC reaction was not used to guess a side.",
+            "Quests with no faction tag from Zephras and not in that faction's OpenXP zone guide stay optional/unverified at the end of each chapter. NorgannonDB has no race restriction on them either, and NPC reaction was not used to guess a side.",
             "Objective coordinates are not shown; turn-in coordinates are shown only where NorgannonDB lists the turn-in NPC or object with a spawn.",
             "A Riverglades level-58 outlier and Hyjal entries with no level are in the unverified list.",
         ],

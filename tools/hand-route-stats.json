@@ -1,8 +1,8 @@
 {
   "rxp": {
-    "sha": "1bc6c8c5f599be1c3bd7f4f2dfa67de19a0acb4b",
-    "date": "2026-12-09T10:45:52Z",
-    "subject": "Update deDE retail starter guides from Pontoon"
+    "sha": "3c860a67566daad310bb837f863ad3f5cb4142a2",
+    "date": "2026-12-16T12:21:00+01:00",
+    "subject": "Minor typo fix"
   },
   "openxp": {
     "sha": "b3f094095ceca7a5eee1d64b2851c861cf25ecf1",
@@ -13,8 +13,8 @@
   "combinedSpeedrun": {
     "Undead": {
       "faction": "Horde",
-      "steps": 2386,
-      "questRefs": 2405,
+      "steps": 2384,
+      "questRefs": 2404,
       "chapters": [
         "1-6 Tirisfal Glades",
         "6-12 Tirisfal Glades",
@@ -97,7 +97,7 @@
     },
     "Orc": {
       "faction": "Horde",
-      "steps": 2501,
+      "steps": 2502,
       "questRefs": 2472,
       "chapters": [
         "1-6 Durotar",
@@ -183,7 +183,7 @@
     },
     "Troll": {
       "faction": "Horde",
-      "steps": 2501,
+      "steps": 2502,
       "questRefs": 2472,
       "chapters": [
         "1-6 Durotar",
@@ -352,7 +352,7 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 2747,
+      "steps": 2748,
       "questRefs": 2750,
       "chapters": [
         "1-9 Zephras Isle V2",
@@ -436,7 +436,7 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2613,
+      "steps": 2607,
       "questRefs": 2630,
       "chapters": [
         "1-6 Northshire",
@@ -532,7 +532,7 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2584,
+      "steps": 2578,
       "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -629,7 +629,7 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2584,
+      "steps": 2578,
       "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -726,7 +726,7 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 2407,
+      "steps": 2410,
       "questRefs": 2538,
       "chapters": [
         "1-6 Shadowglen",
@@ -821,7 +821,7 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 2831,
+      "steps": 2825,
       "questRefs": 2899,
       "chapters": [
         "1-9 Zephras Isle V2",
@@ -918,8 +918,8 @@
   "combinedDungeon": {
     "Undead": {
       "faction": "Horde",
-      "steps": 2456,
-      "questRefs": 2446,
+      "steps": 2460,
+      "questRefs": 2454,
       "chapters": [
         "1-6 Tirisfal Glades",
         "6-12 Tirisfal Glades",
@@ -1005,8 +1005,8 @@
     },
     "Orc": {
       "faction": "Horde",
-      "steps": 2571,
-      "questRefs": 2513,
+      "steps": 2578,
+      "questRefs": 2522,
       "chapters": [
         "1-6 Durotar",
         "6-10 Durotar",
@@ -1094,8 +1094,8 @@
     },
     "Troll": {
       "faction": "Horde",
-      "steps": 2571,
-      "questRefs": 2513,
+      "steps": 2578,
+      "questRefs": 2522,
       "chapters": [
         "1-6 Durotar",
         "6-10 Durotar",
@@ -1183,8 +1183,8 @@
     },
     "Tauren": {
       "faction": "Horde",
-      "steps": 2226,
-      "questRefs": 2312,
+      "steps": 2232,
+      "questRefs": 2321,
       "chapters": [
         "1-6 Mulgore",
         "6-12 Mulgore",
@@ -1269,8 +1269,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 2817,
-      "questRefs": 2791,
+      "steps": 2824,
+      "questRefs": 2800,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -1356,7 +1356,7 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2453,
+      "steps": 2447,
       "questRefs": 2482,
       "chapters": [
         "1-6 Northshire",
@@ -1453,7 +1453,7 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2424,
+      "steps": 2418,
       "questRefs": 2466,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -1551,7 +1551,7 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2424,
+      "steps": 2418,
       "questRefs": 2466,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -1649,7 +1649,7 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 2294,
+      "steps": 2301,
       "questRefs": 2413,
       "chapters": [
         "1-6 Shadowglen",
@@ -1744,7 +1744,7 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 2671,
+      "steps": 2665,
       "questRefs": 2751,
       "chapters": [
         "1-9 Zephras Isle V2",
@@ -1842,8 +1842,8 @@
   "rxpSpeedrun": {
     "Undead": {
       "faction": "Horde",
-      "steps": 1239,
-      "questRefs": 999,
+      "steps": 1237,
+      "questRefs": 998,
       "chapters": [
         "1-6 Tirisfal Glades",
         "6-12 Tirisfal Glades",
@@ -1864,7 +1864,7 @@
     },
     "Orc": {
       "faction": "Horde",
-      "steps": 1354,
+      "steps": 1355,
       "questRefs": 1066,
       "chapters": [
         "1-6 Durotar",
@@ -1888,7 +1888,7 @@
     },
     "Troll": {
       "faction": "Horde",
-      "steps": 1354,
+      "steps": 1355,
       "questRefs": 1066,
       "chapters": [
         "1-6 Durotar",
@@ -1933,7 +1933,7 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 1600,
+      "steps": 1601,
       "questRefs": 1344,
       "chapters": [
         "1-9 Zephras Isle V2",
@@ -1955,7 +1955,7 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 1311,
+      "steps": 1305,
       "questRefs": 1010,
       "chapters": [
         "1-6 Northshire",
@@ -1980,7 +1980,7 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 1282,
+      "steps": 1276,
       "questRefs": 994,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -2006,7 +2006,7 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 1282,
+      "steps": 1276,
       "questRefs": 994,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -2032,7 +2032,7 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 1105,
+      "steps": 1108,
       "questRefs": 918,
       "chapters": [
         "1-6 Shadowglen",
@@ -2056,7 +2056,7 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 1529,
+      "steps": 1523,
       "questRefs": 1279,
       "chapters": [
         "1-9 Zephras Isle V2",
@@ -2082,8 +2082,8 @@
   "openxpSpeedrun": {
     "Undead": {
       "faction": "Horde",
-      "steps": 2386,
-      "questRefs": 2405,
+      "steps": 2384,
+      "questRefs": 2404,
       "chapters": [
         "1-6 Tirisfal Glades",
         "6-12 Tirisfal Glades",
@@ -2164,7 +2164,7 @@
     },
     "Orc": {
       "faction": "Horde",
-      "steps": 2501,
+      "steps": 2502,
       "questRefs": 2472,
       "chapters": [
         "1-6 Durotar",
@@ -2248,7 +2248,7 @@
     },
     "Troll": {
       "faction": "Horde",
-      "steps": 2501,
+      "steps": 2502,
       "questRefs": 2472,
       "chapters": [
         "1-6 Durotar",
@@ -2429,7 +2429,7 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 2613,
+      "steps": 2607,
       "questRefs": 2630,
       "chapters": [
         "1-6 Northshire",
@@ -2523,7 +2523,7 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 2584,
+      "steps": 2578,
       "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",
@@ -2618,7 +2618,7 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 2584,
+      "steps": 2578,
       "questRefs": 2614,
       "chapters": [
         "1-5 Coldridge Valley",

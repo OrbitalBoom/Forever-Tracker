@@ -229,6 +229,38 @@ REAGENT_FIX = {  # (profession id, recipe name) -> [(old item, old count, new it
     (202, "SAF-T Tabs"): [(2570, 1, 2589, 1)],
     (202, "SAF-T Copper Bomb"): [(2570, 1, 2589, 1)],
 }
+# Dec 11, 2026 hotfixes (server-side): Alchemy raid-consumable reagent reductions, exactly as listed in the notes.
+# Imbued Vial -> Crystal Vial swaps assume one vial (the notes give no count change).
+HOTFIX_URL_DEC11 = "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026"
+for _n, _sw in {
+    'Flask of the Titans': [(8846, 30, 8846, 20), (13423, 10, 13423, 6)],
+    'Flask of Distilled Wisdom': [(13463, 30, 13463, 20), (13467, 10, 13467, 6)],
+    'Flask of Supreme Power': [(13463, 30, 13463, 20), (13465, 10, 13465, 6)],
+    'Flask of Chromatic Resistance': [(13467, 30, 13467, 20), (13465, 10, 13465, 6)],
+    'Greater Mageblood Elixir': [(8839, 3, 8839, 2), (8836, 2, 8836, 1)],
+    'Elixir of the Phalanx': [(8838, 4, 8838, 2)],
+    'Elixir of Ferocity': [(8846, 3, 8846, 2)],
+    'Elixir of Cunning': [(8846, 2, 8846, 1)],
+    'Elixir of the Grizzly': [(8846, 3, 8846, 2)],
+    'Elixir of the Whale': [(13463, 3, 13463, 2)],
+    'Elixir of Sages': [(13463, 4, 13463, 3), (18256, 1, 8925, 1)],
+    'Elixir of the Owl': [(13463, 4, 13463, 3), (18256, 1, 8925, 1)],
+    'Elixir of Shadow Power': [(8845, 3, 8845, 2)],
+    'Greater Arcane Elixir': [(13463, 3, 13463, 2)],
+    'Elixir of Nature Power': [(13464, 4, 13464, 3), (8838, 2, 8838, 1)],
+    'Elixir of Wicked Regeneration': [(13463, 2, 13463, 1)],
+    'Elixir of Greater Spirit': [(8836, 3, 8836, 2)],
+    "Greater Cleric's Elixir": [(8836, 3, 8836, 2)],
+    'Elixir of Greater Fortitude': [(8838, 4, 8838, 3)],
+    'Distilled Firewater': [(8846, 2, 8846, 1)],
+    'Major Mana Potion': [(13463, 3, 13463, 2), (13467, 2, 13467, 1)],
+    'Superior Mana Potion': [(8838, 2, 8838, 1), (8839, 2, 8839, 1)],
+    'Mighty Rage Potion': [(8846, 3, 8846, 2)],
+    "Major Mender's Potion": [(13463, 3, 13463, 2), (18256, 1, 8925, 1)],
+    'Major Frenzy Potion': [(13466, 3, 13466, 2), (18256, 1, 8925, 1)],
+    'Major Spellblasting Potion': [(18256, 1, 8925, 1)],
+}.items():
+    REAGENT_FIX[(171, _n)] = _sw
 applied_fixes = []
 
 out_profs = {}
@@ -273,7 +305,7 @@ for pid, pname in PROFS.items():
                     for rg in reagents:
                         if rg[0] == o_item and rg[1] == o_cnt:
                             rg[0], rg[1] = n_item, n_cnt
-                            applied_fixes.append("%s: reagent %d x%d -> %d x%d (Dec 1 hotfix)" % (name, o_item, o_cnt, n_item, n_cnt))
+                            applied_fixes.append("%s: reagent %d x%d -> %d x%d (%s hotfix)" % (name, o_item, o_cnt, n_item, n_cnt, "Dec 11" if pid == 171 else "Dec 1"))
                 reagents.sort()
         if name == "Tanning Rack" and pid == 165 and r.get("requiredSkill", d[0]) == 140:
             d = [x - 15 for x in d]
@@ -352,7 +384,7 @@ for iid in sorted(used_items):
 meta = {
     "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
     "clientBuild": WAGO_BUILD, "lpdbVersion": LPDB_VERSION,
-    "counts": stats, "hotfixesApplied": applied_fixes, "hotfixSource": HOTFIX_URL, "hotfixSources": [HOTFIX_URL, HOTFIX_URL_DEC1, HOTFIX_URL_DEC8],
+    "counts": stats, "hotfixesApplied": applied_fixes, "hotfixSource": HOTFIX_URL, "hotfixSources": [HOTFIX_URL, HOTFIX_URL_DEC1, HOTFIX_URL_DEC8, HOTFIX_URL_DEC11],
     "itemsMissingFromClient": missing,
     "itemFields": ["name", "quality", "vendorBuyCopper", "vendorSellCopper", "soldByVendor", "vendorStack"],
 }

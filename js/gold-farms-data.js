@@ -24,7 +24,12 @@
  * fix and the new one-time Trading Company quests; Hunter and Warlock pets
  * now have 25% more health but deal 20% less auto-attack damage (8 Dec), and
  * boss Bind-on-Pickup loot only goes to players present at the kill (7 Dec).
- * No listed farm's mobs, drops or respawns were changed by the 3–8 Dec notes):
+ * No listed farm's mobs, drops or respawns were changed by the 3–8 Dec notes;
+ * re-checked 16 Dec 2026 through the 15 Dec list — the 11 Dec Alchemy
+ * reagent cuts and Damaged Undermine Supply Crate herb increase are noted on
+ * the high-end herb route; the 15 Dec Beren's Peril (Silverpine) slower
+ * respawn does not touch a listed farm, and no listed farm's mobs, drops or
+ * respawns were changed by the 9–15 Dec notes):
  * - Conquest Capped, "Best Spots for Levels 30-45", updated 16 Nov 2026,
  *   EU AH prices of 15 Nov 2026.
  *   https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/
@@ -1899,7 +1904,7 @@ window.GOLD_FARMS = [
       date: "2026-11-15",
       realm: "PvP realm AH"
     },
-    risk: "Black Lotus and Arcane Crystal are rare and heavily camped. Mid-tier herb prices already dipped in week one.",
+    risk: "Black Lotus and Arcane Crystal are rare and heavily camped. Mid-tier herb prices already dipped in week one. Blizzard's 11 Dec 2026 hotfix cut the herbs in the big raid consumables (for example Flask of the Titans 20 Gromsblood, was 30; Flask of Distilled Wisdom and Supreme Power 20 Dreamfoil, was 30; Flask of Chromatic Resistance 20 Icecap, was 30; Major Mana Potion 2 Dreamfoil and 1 Icecap), made 30-minute stat elixirs last 1 hour, and made the Damaged Undermine Supply Crate give much more of the high-demand raiding herbs (plus Dark Rune and Death Lotus). Fewer herbs per raid and more herbs from crates can push Dreamfoil, Gromsblood, Icecap and Mountain Silversage prices down; check the live AH value above before a long loop. On 15 Dec Blizzard said more targeted changes to consumable and material availability are being discussed.",
     tag: "forever",
     sources: [
       { title: "WoW Forever — Gold Farming Guide: Gold Farming at Level 60", url: "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming-60/", date: "2026-11-16", site: "Conquest Capped" },

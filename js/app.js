@@ -3904,7 +3904,7 @@
     var tag = document.querySelector('script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261209a";
+    return m ? m[1] : "20261216";
   }
 
   function ensureTalentTooltipsLoaded(cb) {
@@ -4022,6 +4022,13 @@
     }
     if (unresolved.length) {
       parts.push('<span class="tt-unresolved">Some values could not be computed from the client data and are shown as raw tokens.</span>');
+    }
+    if (rec.hotfixNotes && rec.hotfixNotes.length) {
+      rec.hotfixNotes.forEach(function (hn) {
+        var d = new Date(hn.date + "T12:00:00Z");
+        var when = isNaN(d) ? hn.date : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+        parts.push('<span class="tt-hotfix">Hotfix ' + escapeHtml(when) + " (not in the client data above yet): " + escapeHtml(hn.text) + "</span>");
+      });
     }
     var src = cell.querySelector(".talent-tip");
     if (src) {
