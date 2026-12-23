@@ -29,7 +29,7 @@
  * reagent cuts and Damaged Undermine Supply Crate herb increase are noted on
  * the high-end herb route; the 15 Dec Beren's Peril (Silverpine) slower
  * respawn does not touch a listed farm, and no listed farm's mobs, drops or
- * respawns were changed by the 9–15 Dec notes):
+ * respawns were changed by the 9–15 Dec notes; re-checked 23 Dec 2026 through the 18 Dec hotfixes — the 17 Dec hotfix doubled average herbs per node (+100%, excluding scarce/zone/quest resources), added a 1–3% bonus Black Lotus chance to high-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, Marefoil), and doubled mana potion drop rates from enemies that drop food/potions (reducing food slightly); noted on the herb routes below):
  * - Conquest Capped, "Best Spots for Levels 30-45", updated 16 Nov 2026,
  *   EU AH prices of 15 Nov 2026.
  *   https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming/
@@ -140,7 +140,7 @@ window.GOLD_FARMS = [
       note: "Forever Scarce material Frilled Lichen can drop from low-level herbs. Boosting.pro (1 Nov 2026, beta): 80 silver to 2.1 gold each. A r/wowforever comment (14 Oct 2026) said Frilled Lichen made a good chunk of gold. Wowhead's Forever Herbalism guide recommends starting zones, then Darkshore, Loch Modan and Silverpine Forest.",
       date: "2026-11-01"
     },
-    risk: "Herb prices swing hard once more gatherers reach the zone. Do not vendor Scarce materials.",
+    risk: "Herb prices swing hard once more gatherers reach the zone. Do not vendor Scarce materials. Blizzard’s 17 Dec 2026 hotfix doubled average herbs harvested per node (+100%), but explicitly excludes Scarce resources like Frilled Lichen.",
     tag: "forever",
     sources: [
       { title: "Herbalism Profession Overview in Forever", url: "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling", date: "2026-11-20", site: "Wowhead" },
@@ -1904,7 +1904,7 @@ window.GOLD_FARMS = [
       date: "2026-11-15",
       realm: "PvP realm AH"
     },
-    risk: "Black Lotus and Arcane Crystal are rare and heavily camped. Mid-tier herb prices already dipped in week one. Blizzard's 11 Dec 2026 hotfix cut the herbs in the big raid consumables (for example Flask of the Titans 20 Gromsblood, was 30; Flask of Distilled Wisdom and Supreme Power 20 Dreamfoil, was 30; Flask of Chromatic Resistance 20 Icecap, was 30; Major Mana Potion 2 Dreamfoil and 1 Icecap), made 30-minute stat elixirs last 1 hour, and made the Damaged Undermine Supply Crate give much more of the high-demand raiding herbs (plus Dark Rune and Death Lotus). Fewer herbs per raid and more herbs from crates can push Dreamfoil, Gromsblood, Icecap and Mountain Silversage prices down; check the live AH value above before a long loop. On 15 Dec Blizzard said more targeted changes to consumable and material availability are being discussed.",
+    risk: "Black Lotus and Arcane Crystal are rare and heavily camped. Mid-tier herb prices already dipped in week one. Blizzard's 11 Dec 2026 hotfix cut the herbs in the big raid consumables (for example Flask of the Titans 20 Gromsblood, was 30; Flask of Distilled Wisdom and Supreme Power 20 Dreamfoil, was 30; Flask of Chromatic Resistance 20 Icecap, was 30; Major Mana Potion 2 Dreamfoil and 1 Icecap), made 30-minute stat elixirs last 1 hour, and made the Damaged Undermine Supply Crate give much more of the high-demand raiding herbs (plus Dark Rune and Death Lotus). Fewer herbs per raid and more herbs from crates can push Dreamfoil, Gromsblood, Icecap and Mountain Silversage prices down; check the live AH value above before a long loop. On 17 Dec 2026 Blizzard doubled average herbs harvested per node (+100%, excluding scarce/zone/quest resources), gave high-level herbs (Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage, Marefoil) a 1–3% chance to also yield 1 bonus Black Lotus, and doubled mana potion drops from enemies that drop food/potions. Higher per-node yield and bonus Black Lotus raise herbs/hour while putting further downward pressure on herb and Black Lotus prices — check the live AH value above before a long loop.",
     tag: "forever",
     sources: [
       { title: "WoW Forever — Gold Farming Guide: Gold Farming at Level 60", url: "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming-60/", date: "2026-11-16", site: "Conquest Capped" },

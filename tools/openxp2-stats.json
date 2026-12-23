@@ -1,11 +1,11 @@
 {
-  "openxpTag": "v2.1.1",
-  "openxpSha": "7f6d9d7b8e4ca22c89d780e2d4e2e83e01f016e7",
+  "openxpTag": "v2.1.3",
+  "openxpSha": "819e10fadba5e9e2dbd12f0609cc7c10d36cab1c",
   "polestarSha": "19bd636e7d6f33231770f6029c76d2d4dfc63798",
   "chapters": 65,
-  "openxpRoutes": 43,
+  "openxpRoutes": 40,
   "combinedRoutes": 55,
-  "droppedOldOpenxpChapters": 152,
+  "droppedOldOpenxpChapters": 0,
   "spliceErrors": [],
   "notes": [],
   "sample": {

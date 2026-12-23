@@ -1296,7 +1296,7 @@ def main():
     stats["parsingGaps"] = gaps
 
     meta = {
-        "builtAt": "2026-12-16",
+        "builtAt": "2026-12-23",
         "levelCap": 60,
         "schema": 2,
         "defaultSource": "combined",

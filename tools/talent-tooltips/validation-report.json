@@ -1,10 +1,10 @@
 {
-  "build": "1.60.1.71427",
+  "build": "1.60.1.71619",
   "zephras": {
-    "rankExact": 1272,
+    "rankExact": 1225,
     "rankTotal": 1294,
-    "rankRate": 0.9829984544049459,
-    "talentExact": 453,
+    "rankRate": 0.9466769706336939,
+    "talentExact": 434,
     "talentTotal": 467
   },
   "sample": {
@@ -256,184 +256,16 @@
         "id": 104912
       }
     ],
-    "zephrasExact": 79,
+    "zephrasExact": 78,
     "zephrasTotal": 83
   },
   "wowhelm": {
-    "abilityMatch": 19,
-    "abilityTotal": 20,
-    "descMatch": 18,
-    "descTotal": 41
+    "abilityMatch": 0,
+    "abilityTotal": 0,
+    "descMatch": 0,
+    "descTotal": 0
   },
-  "wowhelmMismatches": [
-    {
-      "name": "Improved Slam",
-      "kind": "desc-rank1",
-      "ours": "Reduces the cooldown of your Slam ability by 2.5 sec, the cast time and global cooldown by 0.25 sec, and Slam no longer interrupts or delays your melee swing.",
-      "wowhelm": "Reduces the cooldown of your Slam ability by -5.0 sec, the cast time and global cooldown by -0.50 sec, and Slam no longer interrupts or delays your melee swing.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Reckoning",
-      "kind": "desc-rank1",
-      "ours": "Gives you a 8% chance after Blocking and a 20% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every 1.5 sec.",
-      "wowhelm": "Gives you a 0% chance after Blocking and a 0% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every ? sec.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Deadly Aspects",
-      "kind": "desc-rank1",
-      "ours": "While Aspect of the Hawk is active, Auto Shot has a 2% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 2% chance of increasing melee attack speed by 30% for 12 sec.",
-      "wowhelm": "While Aspect of the Hawk is active, Auto Shot has a 10% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 10% chance of increasing melee attack speed by 30% for 12 sec.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Endurance Training",
-      "kind": "desc-rank1",
-      "ours": "Increases the Health and Armor of your pets by 3%.",
-      "wowhelm": "Increases the Health and Armor of your pets by 15%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Focused Fire",
-      "kind": "desc-rank1",
-      "ours": "Increases all damage you and your pet deal by 1% while your pet is active.",
-      "wowhelm": "Increases all damage you and your pet deal by 2% while your pet is active.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Improved Aspect of the Monkey",
-      "kind": "desc-rank1",
-      "ours": "Increases the Dodge bonus of your Aspect of the Monkey by 2%. Additionally, your pet gains 50% of the effect of your Aspect of the Monkey ability.",
-      "wowhelm": "Increases the Dodge bonus of your Aspect of the Monkey by 4%. Additionally, your pet gains 50% of the effect of your Aspect of the Monkey ability.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Improved Revive Pet",
-      "kind": "desc-rank1",
-      "ours": "Revive Pet's casting time is reduced by 3 sec, mana cost is reduced by 20%, and increases the health your pet returns with by an additional 15%.",
-      "wowhelm": "Revive Pet's casting time is reduced by 6 sec, mana cost is reduced by 40%, and increases the health your pet returns with by an additional 30%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Pathfinding",
-      "kind": "desc-rank1",
-      "ours": "Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 3%.",
-      "wowhelm": "Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 6%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Unleashed Fury",
-      "kind": "desc-rank1",
-      "ours": "Increases the damage done by your pets and hawks by 3%.",
-      "wowhelm": "Increases the damage done by your pets and hawks by 20%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Improved Mend Pet",
-      "kind": "desc-rank1",
-      "ours": "Gives your Mend Pet spell a 15% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 10%.",
-      "wowhelm": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Ferocity",
-      "kind": "desc-rank1",
-      "ours": "Increases the critical strike chance of your pets and hawks by 2%.",
-      "wowhelm": "Increases the critical strike chance of your pets and hawks by 16%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Summon Hawk",
-      "kind": "desc-rank1",
-      "ours": "Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
-      "wowhelm": "Command a hawk to dive-bomb your targeted enemy, dealing ? Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Spirit Bond",
-      "kind": "desc-rank1",
-      "ours": "While your pet is active, you and your pet will regenerate 1% of total health every 10 sec.",
-      "wowhelm": "While your pet is active, you and your pet will regenerate 1% of total health every 5 sec.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Bestial Discipline",
-      "kind": "desc-rank1",
-      "ours": "Increases the Focus regeneration of your pets by 10% and allows 25% of your Mana regeneration to continue while casting.",
-      "wowhelm": "Increases the Focus regeneration of your pets by 100% and allows 50% of your Mana regeneration to continue while casting.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Improved Stings",
-      "kind": "desc-rank1",
-      "ours": "Increases the damage of your Serpent Sting ability by 6%, reduces the cooldown of your Viper Sting ability by 2 sec, and increases the duration of your Scorpid Sting ability by 15 sec.",
-      "wowhelm": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by -6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Rapid Killing",
-      "kind": "desc-rank1",
-      "ours": "Reduces the cooldown on your Rapid Fire ability by 1 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 10%.",
-      "wowhelm": "Reduces the cooldown on your Rapid Fire ability by -2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Mutilate",
-      "kind": "ability",
-      "ours": {
-        "cost": "60 Energy",
-        "range": "Melee Range",
-        "cast": "Instant",
-        "cooldown": null,
-        "reqLevel": 40,
-        "costScales": false
-      },
-      "wowhelm": "60 Energy  5 yd range | Instant | Requires Level 40"
-    },
-    {
-      "name": "Death Mark",
-      "kind": "desc-rank1",
-      "ours": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : ${1*$<ratio>}% stored, ${((63+(1*102)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap\r\n   2 points: ${2*$<ratio>}% stored, ${((63+(2*102)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap\r\n   3 points: ${3*$<ratio>}% stored, ${((63+(3*102)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap\r\n   4 points: ${4*$<ratio>}% stored, ${((63+(4*102)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap\r\n   5 points: ${5*$<ratio>}% stored, ${((63+(5*102)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap",
-      "wowhelm": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n   1 point  : ?% stored, ? damage cap\n   2 points: ?% stored, ? damage cap\n   3 points: ?% stored, ? damage cap\n   4 points: ?% stored, ? damage cap\n   5 points: ?% stored, ? damage cap",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Prayer of Mending",
-      "kind": "desc-rank1",
-      "ours": "Places a spell on the target that heals them for ${($m1+($bh*$bc))*$<mult>} the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
-      "wowhelm": "Places a spell on the target that heals them for ? the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Spirit Tap",
-      "kind": "desc-rank1",
-      "ours": "Gives you a 20% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
-      "wowhelm": "Gives you a 0% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Ice Barrier",
-      "kind": "desc-rank1",
-      "ours": "Shield yourself, absorbing ${$s1+($SPFR*0.1)*($11189s3/100+1)} damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
-      "wowhelm": "Shield yourself, absorbing ? damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Demonic Sacrifice",
-      "kind": "desc-rank1",
-      "ours": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hrs. The effect is canceled if any Demon is summoned.\r\n\r\nImp: Increases your Shadow damage by 15%.\r\n\r\nVoidwalker: Restores 2% of your total Mana every 4 sec.\r\n\r\nSuccubus/Incubus: Increases your Fire damage by 15%.\r\n\r\nFelhunter: Restores 3% of your total Health every 4 sec.",
-      "wowhelm": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hours. The effect is canceled if any Demon is summoned.\nImp: Increases your Shadow damage by 15%.\nVoidwalker: Restores 2% of your total Mana every 4 sec.\nSuccubus/Incubus: Increases your Fire damage by 15%.\nFelhunter: Restores 3% of your total Health every 4 sec.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    },
-    {
-      "name": "Moonkin Form",
-      "kind": "desc-rank1",
-      "ours": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-      "wowhelm": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
-      "note": "Wowhelm talent text often uses un-curved SpellEffect (rank-1 stale) values"
-    }
-  ],
+  "wowhelmMismatches": [],
   "unresolvedTalents": [
     {
       "id": "104966",
@@ -513,15 +345,279 @@
   ],
   "zephrasMismatchesHead": [
     {
+      "class": "Warrior",
+      "tree": "Arms",
+      "name": "Spearing Strike",
+      "id": 105949,
+      "rank": 1,
+      "zephras": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+      "ours": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Arms",
+      "name": "Mortal Strike",
+      "id": 105941,
+      "rank": 1,
+      "zephras": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+      "ours": "A vicious strike that deals 150% weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Fury",
+      "name": "Enrage",
+      "id": 105931,
+      "rank": 1,
+      "zephras": "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+      "ours": "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Fury",
+      "name": "Enrage",
+      "id": 105931,
+      "rank": 2,
+      "zephras": "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+      "ours": "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 10% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Fury",
+      "name": "Enrage",
+      "id": 105931,
+      "rank": 3,
+      "zephras": "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+      "ours": "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 15% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Fury",
+      "name": "Enrage",
+      "id": 105931,
+      "rank": 4,
+      "zephras": "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+      "ours": "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 20% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Fury",
+      "name": "Enrage",
+      "id": 105931,
+      "rank": 5,
+      "zephras": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+      "ours": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Iron Will",
+      "id": 113570,
+      "rank": 1,
+      "zephras": "Reduces the duration of Stun and Fear effects inflicted on you by 3%.",
+      "ours": "Reduces the duration of Stun and Fear effects inflicted on you by 5%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Iron Will",
+      "id": 113570,
+      "rank": 2,
+      "zephras": "Reduces the duration of Stun and Fear effects inflicted on you by 6%.",
+      "ours": "Reduces the duration of Stun and Fear effects inflicted on you by 10%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Iron Will",
+      "id": 113570,
+      "rank": 3,
+      "zephras": "Reduces the duration of Stun and Fear effects inflicted on you by 9%.",
+      "ours": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Iron Will",
+      "id": 113570,
+      "rank": 4,
+      "zephras": "Reduces the duration of Stun and Fear effects inflicted on you by 12%.",
+      "ours": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Bastion",
+      "id": 105962,
+      "rank": 1,
+      "zephras": "Increases all damage you deal by 2% while a shield is equipped.",
+      "ours": "Increases all Physical damage you deal by 2% while a shield is equipped.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Bastion",
+      "id": 105962,
+      "rank": 2,
+      "zephras": "Increases all damage you deal by 4% while a shield is equipped.",
+      "ours": "Increases all Physical damage you deal by 4% while a shield is equipped.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Bastion",
+      "id": 105962,
+      "rank": 3,
+      "zephras": "Increases all damage you deal by 6% while a shield is equipped.",
+      "ours": "Increases all Physical damage you deal by 6% while a shield is equipped.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Bastion",
+      "id": 105962,
+      "rank": 4,
+      "zephras": "Increases all damage you deal by 8% while a shield is equipped.",
+      "ours": "Increases all Physical damage you deal by 8% while a shield is equipped.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Warrior",
+      "tree": "Protection",
+      "name": "Bastion",
+      "id": 105962,
+      "rank": 5,
+      "zephras": "Increases all damage you deal by 10% while a shield is equipped.",
+      "ours": "Increases all Physical damage you deal by 10% while a shield is equipped.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Illumination",
+      "id": 105329,
+      "rank": 1,
+      "zephras": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 50% of the base cost of the spell.",
+      "ours": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 70% of the base cost of the spell.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Illumination",
+      "id": 105329,
+      "rank": 2,
+      "zephras": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 50% of the base cost of the spell.",
+      "ours": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 70% of the base cost of the spell.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Illumination",
+      "id": 105329,
+      "rank": 3,
+      "zephras": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 50% of the base cost of the spell.",
+      "ours": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 70% of the base cost of the spell.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Illumination",
+      "id": 105329,
+      "rank": 4,
+      "zephras": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 50% of the base cost of the spell.",
+      "ours": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 70% of the base cost of the spell.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Illumination",
+      "id": 105329,
+      "rank": 5,
+      "zephras": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell.",
+      "ours": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Infusion of Light",
+      "id": 110873,
+      "rank": 1,
+      "zephras": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 0.5 sec.",
+      "ours": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Infusion of Light",
+      "id": 110873,
+      "rank": 2,
+      "zephras": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+      "ours": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
       "class": "Paladin",
       "tree": "Holy",
       "name": "Oath of Light",
       "id": 105330,
       "rank": 1,
       "zephras": "Swear an Oath to protect target ally for 1 hrs, increasing the healing of your Holy Light on them by up to 0, your Flash of Light by up to 0, and your Holy Shock by up to 0. Only one Oath of Light may be sworn by the Paladin at any one time.",
-      "ours": "Swear an Oath to protect target ally for 1 hr, increasing the healing of your Holy Light on them by up to 590, your Flash of Light by up to 172.0835, and your Holy Shock by up to 339.25. Only one Oath of Light may be sworn by the Paladin at any one time.",
+      "ours": "Swear an Oath to protect target ally for 1 hr, increasing the healing of your Holy Light on them by up to 590, your Flash of Light by up to 344.1671, and your Holy Shock by up to 590. Only one Oath of Light may be sworn by the Paladin at any one time.",
       "unresolved": [],
       "scaled": true
+    },
+    {
+      "class": "Paladin",
+      "tree": "Holy",
+      "name": "Holy Shock",
+      "id": 105323,
+      "rank": 1,
+      "zephras": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+      "ours": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally.",
+      "unresolved": [],
+      "scaled": false
     },
     {
       "class": "Hunter",
@@ -596,6 +692,28 @@
     {
       "class": "Priest",
       "tree": "Discipline",
+      "name": "Soul Warding",
+      "id": 105839,
+      "rank": 1,
+      "zephras": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
+      "ours": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%.",
+      "unresolved": [],
+      "scaled": false
+    },
+    {
+      "class": "Priest",
+      "tree": "Discipline",
+      "name": "Penance",
+      "id": 105834,
+      "rank": 1,
+      "zephras": "Launches a volley of holy light at the target, causing 42 Holy damage to an enemy, or 126 healing to an ally, instantly and every 1 sec for 2 sec.",
+      "ours": "Launches a volley of holy light at the target, causing 50.7 Holy damage to an enemy, or 278.1 healing to an ally, instantly and every 1 sec for 2 sec.",
+      "unresolved": [],
+      "scaled": true
+    },
+    {
+      "class": "Priest",
+      "tree": "Discipline",
       "name": "Divine Aegis",
       "id": 105840,
       "rank": 1,
@@ -625,6 +743,17 @@
       "ours": "Your non-periodic critical heals create a protective shield on the target, absorbing 15% of the amount healed. Shields up to 1200 damage and lasts 12 sec.",
       "unresolved": [],
       "scaled": true
+    },
+    {
+      "class": "Priest",
+      "tree": "Discipline",
+      "name": "Power Infusion",
+      "id": 105836,
+      "rank": 1,
+      "zephras": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+      "ours": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+      "unresolved": [],
+      "scaled": false
     },
     {
       "class": "Priest",
@@ -677,124 +806,7 @@
         "${($mws*$s2/60)*100}"
       ],
       "scaled": false
-    },
-    {
-      "class": "Shaman",
-      "tree": "Enhancement",
-      "name": "Maelstrom Weapon",
-      "id": 104741,
-      "rank": 4,
-      "zephras": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec.",
-      "unresolved": [
-        "${($mws*$s2/60)*100}"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Shaman",
-      "tree": "Enhancement",
-      "name": "Maelstrom Weapon",
-      "id": 104741,
-      "rank": 5,
-      "zephras": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a ?% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
-      "ours": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
-      "unresolved": [
-        "${($mws*$s2/60)*100}"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Mage",
-      "tree": "Frost",
-      "name": "Ice Barrier",
-      "id": 105762,
-      "rank": 1,
-      "zephras": "Shield yourself, absorbing ? damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
-      "ours": "Shield yourself, absorbing ${$s1+($SPFR*0.1)*($11189s3/100+1)} damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
-      "unresolved": [
-        "${$s1+($SPFR*0.1)*($11189s3/100+1)}"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 1,
-      "zephras": "Your Searing Pain generates 17% less threat and brands the target for 10 sec. Your pet's next 2 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 17% less threat and brands the target for 10 sec. Your pet's next 2 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 2,
-      "zephras": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 33% less threat and brands the target for 10 sec. Your pet's next 4 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Demonology",
-      "name": "Demonic Brand",
-      "id": 105896,
-      "rank": 3,
-      "zephras": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal ? to ? Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "ours": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal $<minDam> to $<maxDam> Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
-      "unresolved": [
-        "$<minDam>",
-        "$<maxDam>"
-      ],
-      "scaled": false
-    },
-    {
-      "class": "Warlock",
-      "tree": "Destruction",
-      "name": "Conflagrate",
-      "id": 105880,
-      "rank": 1,
-      "zephras": "Ignites a target that is already afflicted by your Immolate spell, dealing 84 to 106 Fire damage and consuming your Immolate effect.",
-      "ours": "Ignites a target that is already afflicted by your Immolate spell, dealing 111 to 142 Fire damage and consuming your Immolate effect.",
-      "unresolved": [],
-      "scaled": true
-    },
-    {
-      "class": "Druid",
-      "tree": "Feral Combat",
-      "name": "Feral Instinct",
-      "id": 104940,
-      "rank": 1,
-      "zephras": "Increases damage done by your Swipe ability by 10% and reduces the chance enemies have to detect you while Prowling as if you were 1 levels higher.",
-      "ours": "Increases damage done by your Swipe ability by 10% and reduces the chance enemies have to detect you while Prowling as if you were 1 level higher.",
-      "unresolved": [],
-      "scaled": false
-    },
-    {
-      "class": "Druid",
-      "tree": "Feral Combat",
-      "name": "Shifting Power",
-      "id": 113563,
-      "rank": 1,
-      "zephras": "Instantly convert ? Mana into ? Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
-      "ours": "Instantly convert $c Mana into $s2 Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.",
-      "unresolved": [
-        "$c",
-        "$s2"
-      ],
-      "scaled": false
     }
   ],
-  "zephrasMismatchCount": 22
+  "zephrasMismatchCount": 69
 }

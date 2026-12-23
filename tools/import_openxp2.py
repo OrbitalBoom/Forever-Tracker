@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Replace OpenXP 1.3.66 chapters in leveling-data.js with OpenXP 2.0 (PoleStar).
 
-OpenXP 2.0 (https://github.com/mjared123/OpenXP, tag v2.1.1) is a different
+OpenXP 2.0 (https://github.com/mjared123/OpenXP, tag v2.1.3) is a different
 author and licence from OpenXP 1.x: the 1-60 route is PoleStar's
 (https://github.com/fitzforge/polestar), both GPL-3.0. RestedXP chapters and
 Forever Tracker add-on zone chapters are left in place. Combined routes keep
@@ -26,9 +26,9 @@ UIMAP = Path("/tmp/guides/RXPGuides/Scripts/UiMap.1.15.9.69722.csv")
 FQ_PATH = Path("/tmp/wowdata/quests/fq-quests.json")
 STATS = ROOT / "tools/openxp2-stats.json"
 
-OXP_TAG = "v2.1.1"
-OXP_SHA = "7f6d9d7b8e4ca22c89d780e2d4e2e83e01f016e7"
-OXP_DATE = "2026-12-15T02:50:33Z"
+OXP_TAG = "v2.1.3"
+OXP_SHA = "819e10fadba5e9e2dbd12f0609cc7c10d36cab1c"
+OXP_DATE = "2026-12-18T11:59:11Z"
 POLESTAR_SHA = "19bd636e7d6f33231770f6029c76d2d4dfc63798"
 
 COLOR = re.compile(r"\|c[0-9A-Fa-f]{8}")
@@ -1020,7 +1020,7 @@ def main():
         "tag": OXP_TAG,
         "sha": OXP_SHA,
         "date": OXP_DATE,
-        "subject": "Release 2.1.1 (PoleStar 1–60 route; SoupEngine zone guides for the new zones are a separate group and not imported)",
+        "subject": "Release 2.1.3 (PoleStar 1–60 route; SoupEngine zone guides for the new zones are a separate group and not imported)",
         "url": "https://github.com/mjared123/OpenXP",
         "license": "GPL-3.0",
     }
