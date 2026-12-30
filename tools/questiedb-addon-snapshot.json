@@ -1,0 +1,189 @@
+{
+ "source": "https://github.com/Questie/QuestieDB",
+ "commit": "6d0be7c06f13660be4d57706eee97cc039508776",
+ "date": "2026-12-30",
+ "license": "GPL-3.0, as permitted by the Questie team (see QuestieDB LICENSE.md)",
+ "quests": {
+  "94504": {
+   "pre": [
+    92111
+   ]
+  },
+  "91564": {
+   "turnin": {
+    "name": "Hnaz Blunderflame",
+    "zone": "Mount Hyjal",
+    "x": 15.6,
+    "y": 50.0,
+    "inZone": true
+   }
+  },
+  "92094": {
+   "turnin": {
+    "name": "Fenwick Togglespring",
+    "zone": "Mount Hyjal",
+    "x": 25.3,
+    "y": 75.9,
+    "inZone": true
+   }
+  },
+  "97001": {
+   "pre": [
+    97000
+   ]
+  },
+  "97007": {
+   "pre": [
+    97006
+   ]
+  },
+  "91698": {
+   "pre": [
+    93952
+   ]
+  },
+  "90865": {
+   "pre": [
+    91881,
+    94782
+   ]
+  },
+  "92102": {
+   "pre": [
+    92101
+   ]
+  },
+  "93551": {
+   "pre": [
+    93510
+   ]
+  },
+  "95273": {
+   "pre": [
+    93830
+   ]
+  },
+  "96404": {
+   "xy": [
+    71.1,
+    51.2
+   ],
+   "giver": "Aisarra Nightmeadow",
+   "turnin": {
+    "name": "Aisarra Nightmeadow",
+    "zone": "Mount Hyjal",
+    "x": 71.1,
+    "y": 51.2,
+    "inZone": true
+   }
+  },
+  "93422": {
+   "pre": [
+    92533,
+    93127
+   ]
+  },
+  "96414": {
+   "xy": [
+    71.1,
+    51.2
+   ],
+   "giver": "Aisarra Nightmeadow",
+   "turnin": {
+    "name": "Aisarra Nightmeadow",
+    "zone": "Mount Hyjal",
+    "x": 71.1,
+    "y": 51.2,
+    "inZone": true
+   }
+  },
+  "96422": {
+   "xy": [
+    71.1,
+    51.2
+   ],
+   "giver": "Aisarra Nightmeadow",
+   "turnin": {
+    "name": "Aisarra Nightmeadow",
+    "zone": "Mount Hyjal",
+    "x": 71.1,
+    "y": 51.2,
+    "inZone": true
+   }
+  },
+  "96344": {
+   "xy": [
+    71.1,
+    51.2
+   ],
+   "giver": "Aisarra Nightmeadow",
+   "turnin": {
+    "name": "Aisarra Nightmeadow",
+    "zone": "Mount Hyjal",
+    "x": 71.1,
+    "y": 51.2,
+    "inZone": true
+   },
+   "pre": [
+    96351
+   ]
+  },
+  "96561": {
+   "pre": [
+    96558
+   ]
+  },
+  "97006": {
+   "pre": [
+    97001
+   ]
+  },
+  "96301": {
+   "pre": [
+    93444
+   ]
+  },
+  "99670": {
+   "pre": [
+    92833
+   ]
+  },
+  "96351": {
+   "xy": [
+    70.7,
+    51.2
+   ],
+   "giver": "Rhylin Stonethorn",
+   "turnin": {
+    "name": "Aisarra Nightmeadow",
+    "zone": "Mount Hyjal",
+    "x": 71.1,
+    "y": 51.2,
+    "inZone": true
+   }
+  },
+  "95183": {
+   "pre": [
+    95424,
+    95425
+   ]
+  },
+  "95288": {
+   "pre": [
+    93976,
+    94928
+   ]
+  },
+  "93125": {
+   "pre": [
+    93058,
+    93062
+   ]
+  },
+  "93609": {
+   "pre": [
+    93606
+   ]
+  }
+ }
+}

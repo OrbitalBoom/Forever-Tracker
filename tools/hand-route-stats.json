@@ -1,8 +1,8 @@
 {
   "rxp": {
-    "sha": "b69b053912a32ea3c641c2235e462fee6f675d99",
-    "date": "2026-12-22T10:48:18+07:00",
-    "subject": "Minor travel autoskip fix RoL prereq section"
+    "sha": "bb94cf9ca766e9c21ebd75806d8b3ef181ac997a",
+    "date": "2026-12-30T15:01:35+01:00",
+    "subject": "Hearthstone step fix"
   },
   "openxp": {
     "sha": "819e10fadba5e9e2dbd12f0609cc7c10d36cab1c",
@@ -104,8 +104,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 1601,
-      "questRefs": 1344,
+      "steps": 1596,
+      "questRefs": 1331,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -114,7 +114,7 @@
         "17-22 Stonetalon/Barrens/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -227,8 +227,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 1523,
-      "questRefs": 1279,
+      "steps": 1518,
+      "questRefs": 1266,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -239,7 +239,7 @@
         "20-21 Darkshore/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -356,8 +356,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 1677,
-      "questRefs": 1394,
+      "steps": 1672,
+      "questRefs": 1381,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -369,7 +369,7 @@
         "21-22 Wailing Caverns"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -381,8 +381,8 @@
     },
     "Human": {
       "faction": "Alliance",
-      "steps": 1145,
-      "questRefs": 862,
+      "steps": 1146,
+      "questRefs": 863,
       "chapters": [
         "1-6 Northshire",
         "6-11 Elwynn Forest",
@@ -407,8 +407,8 @@
     },
     "Dwarf": {
       "faction": "Alliance",
-      "steps": 1116,
-      "questRefs": 846,
+      "steps": 1117,
+      "questRefs": 847,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -434,8 +434,8 @@
     },
     "Gnome": {
       "faction": "Alliance",
-      "steps": 1116,
-      "questRefs": 846,
+      "steps": 1117,
+      "questRefs": 847,
       "chapters": [
         "1-5 Coldridge Valley",
         "5-11 Dun Morogh",
@@ -461,8 +461,8 @@
     },
     "Night Elf": {
       "faction": "Alliance",
-      "steps": 999,
-      "questRefs": 793,
+      "steps": 1000,
+      "questRefs": 794,
       "chapters": [
         "1-6 Shadowglen",
         "6-11 Teldrassil",
@@ -485,8 +485,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 1363,
-      "questRefs": 1131,
+      "steps": 1359,
+      "questRefs": 1119,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -498,7 +498,7 @@
         "20-21 Darkshore/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -603,8 +603,8 @@
     },
     "Windshaper Skyborne": {
       "faction": "Horde",
-      "steps": 1601,
-      "questRefs": 1344,
+      "steps": 1596,
+      "questRefs": 1331,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -613,7 +613,7 @@
         "17-22 Stonetalon/Barrens/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -726,8 +726,8 @@
     },
     "High Order Skyborne": {
       "faction": "Alliance",
-      "steps": 1523,
-      "questRefs": 1279,
+      "steps": 1518,
+      "questRefs": 1266,
       "chapters": [
         "1-9 Zephras Isle V2",
         "9-13 Zephras Isle V2",
@@ -738,7 +738,7 @@
         "20-21 Darkshore/Ashenvale"
       ],
       "newZones": {
-        "Zephras Isle": 790,
+        "Zephras Isle": 785,
         "Riverglades": 0,
         "Shen'dralas": 0,
         "Mount Hyjal": 0
@@ -919,7 +919,7 @@
         "Windshaper Skyborne",
         "High Order Skyborne"
       ],
-      "steps": 1580
+      "steps": 1570
     },
     "Riverglades": {
       "races": [],

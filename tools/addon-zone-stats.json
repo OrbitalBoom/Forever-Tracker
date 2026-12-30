@@ -183,11 +183,11 @@
           93584,
           92169,
           93407,
-          99670,
           93197,
           92833,
           93444,
           93848,
+          99670,
           93521,
           97009,
           96999
@@ -241,7 +241,7 @@
           "questCount": 145,
           "steps": 151,
           "naiveTravel": 2733.6,
-          "optimizedTravel": 687.2,
+          "optimizedTravel": 687.4,
           "travelReducedPct": 74.9,
           "window": [
             55,
@@ -279,7 +279,7 @@
                 60
               ],
               "naiveTravel": 1310.9,
-              "optimizedTravel": 453.3,
+              "optimizedTravel": 453.5,
               "travelReducedPct": 65.4
             }
           ],
@@ -318,7 +318,7 @@
               60
             ],
             "naiveTravel": 1310.9,
-            "optimizedTravel": 453.3,
+            "optimizedTravel": 453.5,
             "travelReducedPct": 65.4
           }
         ],
@@ -410,16 +410,16 @@
           92500,
           92169,
           93407,
-          99670,
           93584,
-          93422,
           92533,
           93197,
           92017,
           93444,
           96303,
           92833,
+          93422,
           93848,
+          99670,
           93521,
           97009,
           96959,
@@ -492,8 +492,8 @@
           "questCount": 96,
           "steps": 104,
           "naiveTravel": 1554.1,
-          "optimizedTravel": 444.4,
-          "travelReducedPct": 71.4,
+          "optimizedTravel": 451.3,
+          "travelReducedPct": 71.0,
           "window": [
             35,
             45
@@ -545,8 +545,8 @@
                 43
               ],
               "naiveTravel": 989.4,
-              "optimizedTravel": 215.2,
-              "travelReducedPct": 78.2
+              "optimizedTravel": 222.1,
+              "travelReducedPct": 77.6
             },
             {
               "band": [
@@ -630,8 +630,8 @@
               43
             ],
             "naiveTravel": 989.4,
-            "optimizedTravel": 215.2,
-            "travelReducedPct": 78.2
+            "optimizedTravel": 222.1,
+            "travelReducedPct": 77.6
           },
           {
             "band": [
@@ -709,9 +709,7 @@
           96104,
           95163,
           95162,
-          95183,
           94556,
-          96026,
           95424,
           95425,
           94668,
@@ -724,6 +722,8 @@
           94733,
           94734,
           94737,
+          95183,
+          96026,
           94672,
           94680,
           94744,

@@ -1,6 +1,6 @@
 /* Lazy-loaded Classic random-suffix helpers. Data: data/items/suffixes.js */
 (function () {
-  var VERSION = "20261223";
+  var VERSION = "20261230";
   var loading = null;
   var ready = false;
 

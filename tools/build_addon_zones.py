@@ -271,6 +271,7 @@ def merge_quests():
                 master[qid].setdefault("exclusiveTo", [])
                 master[qid].setdefault("requiredLevel", None)
     apply_norgannondb(master)
+    apply_questie(master)
     return master
 
 
@@ -385,6 +386,29 @@ def apply_norgannondb(master):
     })
     print("NorgannonDB", info.get("generated"), "matched", stats["matched"], "dropped", len(stats["dropped"]),
           "coordsFilled", len(stats["coordsFilled"]), "outside", len(stats["outside"]), "turnins", stats["turnins"], "prereqs", stats["prereqs"])
+
+
+QUESTIE_SNAPSHOT = Path(__file__).resolve().parent / "questiedb-addon-snapshot.json"
+QUESTIE_META = {}
+
+
+def apply_questie(master):
+    """Fill gaps from the Dec 30, 2026 QuestieDB Forever export; keep earlier sources' values."""
+    if not QUESTIE_SNAPSHOT.exists():
+        return
+    snap = json.loads(QUESTIE_SNAPSHOT.read_text())
+    QUESTIE_META.update({k: v for k, v in snap.items() if k != "quests"})
+    for key, rec in snap["quests"].items():
+        q = master.get(int(key))
+        if q is None:
+            continue
+        if rec.get("turnin") and (not q.get("turnin") or q["turnin"].get("x") is None):
+            q["turnin"] = dict(rec["turnin"])
+        if rec.get("pre") and not q.get("pre"):
+            q["pre"] = list(rec["pre"])
+        if rec.get("level") and not q.get("level"):
+            q["level"] = rec["level"]
+        q["questie"] = rec
 
 
 def side_ok(side, faction):
@@ -636,6 +660,19 @@ def build_zone_chapters(zone, faction, quests, travel_text, start_lv):
         if not q.get("xy") and not q.get("outside") and soup.get("xy", {}).get(faction):
             q["xy"] = soup["xy"][faction]
             q["xy_src"] = "openxp-soupengine"
+        # Keep earlier sources (including OpenXP) and use QuestieDB only for remaining gaps.
+        qr = q.get("questie") or {}
+        if fac is None and qr.get("side"):
+            fac = side_ok(qr["side"], faction)
+            q["side"] = qr["side"]
+        if not q.get("xy") and not q.get("outside"):
+            if qr.get("xy"):
+                q["xy"] = tuple(qr["xy"])
+                q["xy_src"] = "questiedb"
+                if not q.get("giver"):
+                    q["giver"] = qr.get("giver")
+            elif qr.get("outside"):
+                q["outside"] = dict(qr["outside"])
         has_xy = bool(q.get("xy")) or bool(q.get("outside"))
         window_ok = in_window(q, lo, hi)
         reasons = []
@@ -968,6 +1005,8 @@ def main():
     names.update(quest_names)
     data.setdefault("coordLabels", {})["zephras-list"] = "Zephras list (already-fetched snapshot)"
     data["coordLabels"]["norgannondb"] = "NorgannonDB (QuestieDB-based) spawn"
+    if QUESTIE_META:
+        data['coordLabels']['questiedb'] = 'QuestieDB Forever spawn'
 
     splices = {}
     for rid, rec in data["routes"].items():
@@ -1019,6 +1058,7 @@ def main():
             "NorgannonDB {} (GPL-3.0; QuestieDB {} Forever data): quest starters/finishers, NPC spawns, prerequisites, exclusiveTo".format(
                 NORG_META.get("version") or "?",
                 next((x.get("version") for x in (NORG_META.get("sources") or []) if x.get("name") == "QuestieDB"), "?")),
+            *(["QuestieDB Forever commit {} ({}): fills missing pickup coordinates, turn-ins and prerequisites".format(QUESTIE_META["commit"][:8], QUESTIE_META["date"])] if QUESTIE_META else []),
             "tyler3497/forever-quests and ForeverDB snapshot were checked; they have no Riverglades / Shen'dralas / Mount Hyjal records",
         ] + ([
             "OpenXP {} SoupEngine zone guides (GPL-3.0; built from forever-db and QuestieDB): a quest that a faction's zone guide accepts counts as that faction's tag when Zephras has none, and its accept spot fills missing pickup coordinates ({} quests matched)".format(SOUP_TAG, SOUP_META.get("matched"))

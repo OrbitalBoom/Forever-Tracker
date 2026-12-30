@@ -24,6 +24,7 @@ TALENTS = ROOT / "js/talents.js"
 # talent id -> (hotfix date, Blizzard notes URL)
 NOTES = "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026"
 OVERRIDES = {
+    113570: ("2026-12-15", "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026"),  # Iron Will: 5 ranks -> 3
     104923: ("2026-11-25", NOTES),  # Improved Wrath -> Starlight Wrath
     104931: ("2026-11-25", NOTES),  # Improved Moonfire -> Moon and Stars
     104933: ("2026-11-25", NOTES),  # Improved Starfire 5 -> 2 ranks
@@ -58,7 +59,7 @@ HOTFIX_LINES = {
     ("Warrior", "Spearing Strike"): [("2026-12-15", "Spearing Strike now generates 15 Rage (was a cost of 15 Rage) and has a 15 second cooldown (was 20 seconds). It also deals its increased damage against targets that have an active Physical damage Absorb (e.g. Ice Barrier, Mana Shield, Power Word: Shield, and Templar's Bulwark).")],
     ("Warrior", "Mortal Strike"): [("2026-12-15", "Mortal Strike now deals 150% Weapon damage (Was 100%).")],
     ("Warrior", "Enrage"): [("2026-12-15", "Enrage now gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 seconds.")],
-    ("Warrior", "Iron Will"): [("2026-12-15", "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction). The talent data here still shows 5 ranks until the client/Zephras data catches up.")],
+    ("Warrior", "Iron Will"): [("2026-12-15", "Iron Will changed to a 3-point talent granting 5/10/15% duration reduction to Fear and Stun effects (was a 5-point talent granting 3/6/9/12/15% duration reduction). ")],
     ("Mage", "Winter's Chill"): [("2026-12-14", "Winter's Chill's chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt.")],
     ("Mage", "Ice Barrier"): [("2026-12-11", "Ice Barrier base points of Ranks 1 and 2 increased by 20% and Rank 3 by 10%. Rank 4 unchanged.")],
 }

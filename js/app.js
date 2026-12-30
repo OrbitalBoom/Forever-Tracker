@@ -2800,6 +2800,32 @@
     if (L.maxLevel == null) L.maxLevel = 60;
     if (L.includeNewZones == null) L.includeNewZones = true;
     if (!L.byChar) L.byChar = {};
+    // Dec 30, 2026: RestedXP merged several separate Horde Shaman steps into shared Skyborne steps.
+    var migrations = (levelingPack().meta || {}).stepMigrations || {};
+    Object.keys(migrations).forEach(function (version) {
+      if (L.stepMigrations && L.stepMigrations[version]) return;
+      var map = migrations[version];
+      Object.keys(L.byChar).forEach(function (key) {
+        var prog = L.byChar[key];
+        if (!prog || typeof prog !== "object") return;
+        Object.keys(map).forEach(function (from) {
+          var to = map[from];
+          if (prog.done && prog.done[from]) {
+            prog.done[to] = true;
+            if (prog.skipped) delete prog.skipped[to];
+          }
+          if (prog.skipped && prog.skipped[from] && !(prog.done && prog.done[to])) {
+            prog.skipped[to] = prog.skipped[to] || true;
+          }
+          if (prog.notes && prog.notes[from]) {
+            if (!prog.notes[to]) prog.notes[to] = prog.notes[from];
+            else if (prog.notes[to] !== prog.notes[from]) prog.notes[to] = prog.notes[to] + String.fromCharCode(10) + prog.notes[from];
+          }
+        });
+      });
+      if (!L.stepMigrations || typeof L.stepMigrations !== "object") L.stepMigrations = {};
+      L.stepMigrations[version] = true;
+    });
   }
 
   function levelingCharKey() {
@@ -3904,7 +3930,7 @@
     var tag = document.querySelector('script[src*="js/app.js"]');
     var src = tag && (tag.getAttribute("src") || "");
     var m = src.match(/[?&]v=([^&]+)/);
-    return m ? m[1] : "20261223";
+    return m ? m[1] : "20261230";
   }
 
   function ensureTalentTooltipsLoaded(cb) {
